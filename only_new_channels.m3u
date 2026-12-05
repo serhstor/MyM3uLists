@@ -1,6 +1,6 @@
 #EXTM3U
-# Generated: 2026-12-05 23:02:59
-# Total channels: 2637
+# Generated: 2026-12-05 23:58:03
+# Total channels: 2555
 # Total groups: 20
 
 # ========== БЕЛАРУСЬ (18 каналов) ==========
@@ -307,23 +307,23 @@ http://92.114.85.87:8016/play/a00a/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HQ8UyhL.png" tvg-id="WPolscePL.pl@SD" group-title="Polska",W Polsce PL (720p)
 https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8
 
-# ========== UKRAINE (1939 каналов) ==========
+# ========== UKRAINE (1849 каналов) ==========
 #EXTINF:-1 tvg-name=".black" group-title="Ukraine",.black
 http://s2.00x00.es/10161/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/.black%20orig.png" tvg-id=".black" group-title="Ukraine",.black
 https://live.uspeh.my/8663/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/.red%20HD%20orig.png" tvg-id=".red" group-title="Ukraine",.red
-https://live.uspeh.my/8653/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name=".red" group-title="Ukraine",.red
 http://s2.00x00.es/10160/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name=".red HD" group-title="Ukraine",.red HD
-http://s2.00x00.es/10159/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/.red%20HD%20orig.png" tvg-id=".red" group-title="Ukraine",.red
+https://live.uspeh.my/8653/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/.red%20HD%20orig.png" tvg-id=".red HD" group-title="Ukraine",.red HD
 https://live.uspeh.my/8929/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/.sci-fi%20orig.png" tvg-id=".sci-fi" group-title="Ukraine",.sci-fi
-https://live.uspeh.my/8115/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name=".red HD" group-title="Ukraine",.red HD
+http://s2.00x00.es/10159/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",.sci-fi
 https://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/.sci-fi%20orig.png" tvg-id=".sci-fi" group-title="Ukraine",.sci-fi
+https://live.uspeh.my/8115/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="Ukraine",007: СПЕКТР (2015)
 https://s3.mvzd.ru/content/sp/ec/Spectre_2015_x264_BDRip_1080p_ExKinoRay_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",1 Radio
@@ -344,10 +344,10 @@ http://s2.00x00.es/10602/index.m3u8?token=0C0BB8C458E3
 https://live.uspeh.my/8116/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="1+1 Міжнародний" group-title="Ukraine",1+1 Міжнародний
 http://s2.00x00.es/10604/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="1+1 Україна" group-title="Ukraine",1+1 Україна
-http://s2.00x00.es/10617/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",1+1 Україна
 http://portal.ott.pink/C5UK_1plus1SD/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
+#EXTINF:-1 tvg-name="1+1 Україна" group-title="Ukraine",1+1 Україна
+http://s2.00x00.es/10617/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",1+1 Україна (UA)
 http://portal.ott.pink/C5UK_1plus1SD/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%20HD.png" tvg-id="1+1 Україна HD UA" group-title="Ukraine",1+1 Україна HD UA
@@ -381,9 +381,9 @@ https://s4.mvzd.ru/content/gr/eh/28_Years_Later_2025_1080p_MA_WEB-DL_DDP5_1_H_26
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/5z/mq/1897665_720x406.webp" group-title="Ukraine",28 недель спустя (2007)
 https://s4.mvzd.ru/content/4b/nu/28_Weeks_Later_2007_1080p_BluRay_2xRus_Ukr_Eng_HDCLUB-SbR_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",2x2
-https://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
-#EXTINF:-1 group-title="Ukraine",2x2
 http://5.188.221.43:8080/play/2x2
+#EXTINF:-1 group-title="Ukraine",2x2
+https://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/p2/q8/1200x675_720x406.webp" group-title="Ukraine",300 спартанцев (1962)
 https://s5.mvzd.ru/content/fx/wx/Trista_spartantsev_1962_DivX_DVDRip_Kinozal_TV_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0j5Aget.png" group-title="Ukraine",30A The Beach Show
@@ -460,14 +460,14 @@ https://live.uspeh.my/8204/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 https://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Amedia%202%20HD.png" tvg-id="AMEDIA 2 HD" group-title="Ukraine",AMEDIA 2 HD
 https://live.uspeh.my/8927/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 group-title="Ukraine",Amedia Hit
-https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 #EXTINF:-1 tvg-name="Amedia Hit" group-title="Ukraine",Amedia Hit
 http://s2.00x00.es/10165/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Amedia hit HD" group-title="Ukraine",Amedia hit HD
-http://s2.00x00.es/10178/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 group-title="Ukraine",Amedia Hit
+https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Amedia%20Hit%20HD%20orig.png" tvg-id="AMEDIA Hit HD" group-title="Ukraine",AMEDIA Hit HD
 https://live.uspeh.my/8159/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="Amedia hit HD" group-title="Ukraine",Amedia hit HD
+http://s2.00x00.es/10178/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Amedia Premium" group-title="Ukraine",Amedia Premium
 http://s2.00x00.es/10162/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Amedia%20Premium%20HD%20orig.png" tvg-id="AMEDIA Premium HD" group-title="Ukraine",AMEDIA Premium HD
@@ -504,6 +504,10 @@ http://kinowalk.hopto.org/baragozz_tv_live
 http://91.205.196.7:8000/play/a00y
 #EXTINF:-1 group-title="Ukraine",bbc
 http://85.117.61.84/bbc/index.m3u8
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20Action%20HD.png" tvg-id="BCU Action HD" group-title="Ukraine",BCU Action HD
+https://live.uspeh.my/8481/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="BCU Action HD" group-title="Ukraine",BCU Action HD
+http://s2.00x00.es/10344/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20Catastrophe%20HD.png" tvg-id="BCU Catastrophe HD" group-title="Ukraine",BCU Catastrophe HD
 https://live.uspeh.my/8877/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="BCU Catastrophe HD" group-title="Ukraine",BCU Catastrophe HD
@@ -512,24 +516,24 @@ http://s2.00x00.es/10343/index.m3u8?token=0C0BB8C458E3
 https://live.uspeh.my/8891/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="BCU Cinema HD" group-title="Ukraine",BCU Cinema HD
 http://s2.00x00.es/10341/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20Cinema+%20HD.png" tvg-id="BCU Cinema+ HD" group-title="Ukraine",BCU Cinema+ HD
-https://live.uspeh.my/8892/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="BCU Cinema+ HD" group-title="Ukraine",BCU Cinema+ HD
 http://s2.00x00.es/10342/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20Comedy%20HD.png" tvg-id="BCU Comedy HD" group-title="Ukraine",BCU Comedy HD
-https://live.uspeh.my/8477/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20Cinema+%20HD.png" tvg-id="BCU Cinema+ HD" group-title="Ukraine",BCU Cinema+ HD
+https://live.uspeh.my/8892/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="BCU Comedy HD" group-title="Ukraine",BCU Comedy HD
 http://s2.00x00.es/10340/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20Comedy%20HD.png" tvg-id="BCU Comedy HD" group-title="Ukraine",BCU Comedy HD
+https://live.uspeh.my/8477/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20Criminal%20HD.png" tvg-id="BCU Criminal HD" group-title="Ukraine",BCU Criminal HD
 https://live.uspeh.my/8890/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-name="BCU Fantastic HD" group-title="Ukraine",BCU Fantastic HD
-http://s2.00x00.es/10336/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20Fantastic%20HD.png" tvg-id="BCU Fantastic HD" group-title="Ukraine",BCU Fantastic HD
 https://live.uspeh.my/8478/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20History%20HD.png" tvg-id="BCU History HD" group-title="Ukraine",BCU History HD
-https://live.uspeh.my/8881/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="BCU Fantastic HD" group-title="Ukraine",BCU Fantastic HD
+http://s2.00x00.es/10336/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="BCU History HD" group-title="Ukraine",BCU History HD
 http://s2.00x00.es/10347/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20History%20HD.png" tvg-id="BCU History HD" group-title="Ukraine",BCU History HD
+https://live.uspeh.my/8881/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="BCU Kinorating HD" group-title="Ukraine",BCU Kinorating HD
 http://s2.00x00.es/10348/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20Kinorating%20HD.png" tvg-id="BCU Kinorating HD" group-title="Ukraine",BCU Kinorating HD
@@ -554,6 +558,8 @@ http://s2.00x00.es/10338/index.m3u8?token=0C0BB8C458E3
 https://live.uspeh.my/8910/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20Romantic%20HD.png" tvg-id="BCU Romantic HD" group-title="Ukraine",BCU Romantic HD
 https://live.uspeh.my/8884/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="BCU Romantic HD" group-title="Ukraine",BCU Romantic HD
+http://s2.00x00.es/10349/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20Russia%2090s%20HD.png" tvg-id="BCU Russia 90s HD" group-title="Ukraine",BCU Russia 90s HD
 https://live.uspeh.my/8980/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="BCU Russian HD" group-title="Ukraine",BCU Russian HD
@@ -566,10 +572,10 @@ http://s2.00x00.es/10345/index.m3u8?token=0C0BB8C458E3
 https://live.uspeh.my/8912/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20TruMotion%20HD.png" tvg-id="BCU TruMotion HD" group-title="Ukraine",BCU TruMotion HD
 https://live.uspeh.my/8977/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-name="BCU VHS HD" group-title="Ukraine",BCU VHS HD
-http://s2.00x00.es/10350/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/BCU%20VHS%20HD.png" tvg-id="BCU VHS HD" group-title="Ukraine",BCU VHS HD
 https://live.uspeh.my/8908/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="BCU VHS HD" group-title="Ukraine",BCU VHS HD
+http://s2.00x00.es/10350/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="BCU Кинозал Premiere 1 HD" group-title="Ukraine",BCU Кинозал Premiere 1 HD
 http://s2.00x00.es/10333/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="BCU Кинозал Premiere 2 HD" group-title="Ukraine",BCU Кинозал Premiere 2 HD
@@ -666,18 +672,18 @@ http://s2.00x00.es/10654/index.m3u8?token=0C0BB8C458E3
 http://s2.00x00.es/10656/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Cine+ Legend" group-title="Ukraine",Cine+ Legend
 http://s2.00x00.es/10655/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 group-title="Ukraine",cinema
-http://85.117.61.84/cinema/index.m3u8
 #EXTINF:-1 tvg-name="Cinema" group-title="Ukraine",Cinema
 http://s2.00x00.es/10182/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 group-title="Ukraine",cinema
+http://85.117.61.84/cinema/index.m3u8
 #EXTINF:-1 group-title="Ukraine",Cinema
 http://185.46.16.239:8000/Cinema
 #EXTINF:-1 tvg-name="Cinema Action HD" group-title="Ukraine",Cinema Action HD
 http://s2.00x00.es/20970/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Cinema%20HD.png" tvg-id="Cinema HD" group-title="Ukraine",Cinema HD
-https://live.uspeh.my/8949/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Cinema HD" group-title="Ukraine",Cinema HD
 http://s2.00x00.es/10183/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Cinema%20HD.png" tvg-id="Cinema HD" group-title="Ukraine",Cinema HD
+https://live.uspeh.my/8949/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Cinema Kinohit HD" group-title="Ukraine",Cinema Kinohit HD
 http://s2.00x00.es/20968/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Cinema Legend HD" group-title="Ukraine",Cinema Legend HD
@@ -732,6 +738,8 @@ https://live.uspeh.my/8957/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 http://s2.00x00.es/20980/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/cineman-lesnik.png" tvg-id="CineMan Лесник HD" group-title="Ukraine",CineMan Лесник HD
 https://live.uspeh.my/8767/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="CineMan Мелодрама" group-title="Ukraine",CineMan Мелодрама
+http://s2.00x00.es/20979/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/cineman-melodrama.png" tvg-id="CineMan Мелодрама HD" group-title="Ukraine",CineMan Мелодрама HD
 https://live.uspeh.my/8955/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/cineman-musw.png" tvg-id="CineMan Ментовские войны HD" group-title="Ukraine",CineMan Ментовские войны HD
@@ -768,10 +776,10 @@ http://cdn.adultiptv.net/cuckold.m3u8
 http://kinowalk.hopto.org/czmmusic_live
 #EXTINF:-1 group-title="Ukraine",Das Erste
 https://derste247livede.akamaized.net/hls/live/658317/daserste_de/master.m3u8
-#EXTINF:-1 tvg-logo="https://mytv.do.am/logo/deltatravel.png" group-title="Ukraine",Delta Travel
-http://185.177.104.228:8597/Delta-Travel_HD(+0)/index.m3u8
 #EXTINF:-1 group-title="Ukraine",DELTA TRAVEL
 http://91.205.196.7:8000/play/a025
+#EXTINF:-1 tvg-logo="https://mytv.do.am/logo/deltatravel.png" group-title="Ukraine",Delta Travel
+http://185.177.104.228:8597/Delta-Travel_HD(+0)/index.m3u8
 #EXTINF:-1 tvg-name="DetectiveJam" group-title="Ukraine",DetectiveJam
 http://s2.00x00.es/10238/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/DetectiveJam%20HD.png" tvg-id="DetectiveJam" group-title="Ukraine",DetectiveJam
@@ -826,10 +834,10 @@ http://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 #EXTINF:-1 group-title="Ukraine",Euronews EN
 http://85.117.37.43/Euronews/index.m3u8
-#EXTINF:-1 group-title="Ukraine",EUROSPORT 1 HD
-http://91.205.196.7:8000/play/a02v
 #EXTINF:-1 group-title="Ukraine",Eurosport 1 HD
 http://178.134.1.158:8081/eurosport/index.m3u8?token=tva.in.ua
+#EXTINF:-1 group-title="Ukraine",EUROSPORT 1 HD
+http://91.205.196.7:8000/play/a02v
 #EXTINF:-1 group-title="Ukraine",EUROSPORT 2 HD
 http://91.205.196.7:8000/play/a02w
 #EXTINF:-1 group-title="Ukraine",Eurosport_1_HD
@@ -870,10 +878,10 @@ http://85.117.61.84/fashion/index.m3u8
 http://91.205.196.7:8000/play/a02t
 #EXTINF:-1 group-title="Ukraine",Finest TV
 http://media.finest.tv/hls/live.m3u8
-#EXTINF:-1 tvg-name="FlixSnip" group-title="Ukraine",FlixSnip
-http://s2.00x00.es/10129/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/FlixSnip%20HD.png" tvg-id="FlixSnip" group-title="Ukraine",FlixSnip
 https://live.uspeh.my/8928/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="FlixSnip" group-title="Ukraine",FlixSnip
+http://s2.00x00.es/10129/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",Formula
 https://tv.cdn.xsg.ge/c4635/TVFormula/playlist.m3u8
 #EXTINF:-1 group-title="Ukraine",Formula TV HD
@@ -942,10 +950,10 @@ https://tv.mediacp.eu:8081/happyradio/index.m3u8
 http://cdn.adultiptv.net/hardcore.m3u8
 #EXTINF:-1 tvg-name="History HD" group-title="Ukraine",History HD
 http://s2.00x00.es/20963/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 group-title="Ukraine",Hollywood
-http://212.42.102.51:802/play/hollywood
 #EXTINF:-1 tvg-name="Hollywood" group-title="Ukraine",Hollywood
 http://s2.00x00.es/10166/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 group-title="Ukraine",Hollywood
+http://212.42.102.51:802/play/hollywood
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Hollywood%20HD%20orig.png" tvg-id="Hollywood HD" group-title="Ukraine",Hollywood HD
 https://live.uspeh.my/8651/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Hollywood HD" group-title="Ukraine",Hollywood HD
@@ -1021,9 +1029,9 @@ https://live.uspeh.my/9084/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fEjPBk3.png" group-title="Ukraine",Key TV (720p)
 http://media4.tripsmarter.com:1935/LiveTV/KTVHD/playlist.m3u8
 #EXTINF:-1 group-title="Ukraine",KHL
-https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
-#EXTINF:-1 group-title="Ukraine",KHL
 http://85.117.61.84/khl/index.m3u8
+#EXTINF:-1 group-title="Ukraine",KHL
+https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
 #EXTINF:-1 group-title="Ukraine",Kineko
 http://185.121.1.163:8083/Kineko/index.m3u8
 #EXTINF:-1 group-title="Ukraine",Kino
@@ -1060,6 +1068,8 @@ http://kinowalk.hopto.org/yurich_kinomix_live
 http://kinowalk.hopto.org/dak3767_live
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/315?unique=2026-06-15+10%3A29%3A13.651493&access_token=840f7baa-6c2f-47db-9472-837aaec58b79" group-title="Ukraine",KinoPro
 http://kinowalk.hopto.org/kinopro_live
+#EXTINF:-1 tvg-name="Kinoshka Ukraine HD" group-title="Ukraine",Kinoshka Ukraine HD
+http://s2.00x00.es/10650/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/335?unique=2026-07-23+16%3A59%3A50.988372&access_token=8a94c915-f2ff-4758-8ea7-86b19aa2d19c" group-title="Ukraine",Kinoshnik_8
 http://kinowalk.hopto.org/kinoshnik_8_live
 #EXTINF:-1 tvg-logo="https://kinowalk.hopto.org/web/image/231/128x128?unique=2026-03-01%2018:13:54.866463&access_token=9715ea54-6d29-4cd5-8845-9aaa72ba071c" group-title="Ukraine",Kinowalk prime
@@ -1170,6 +1180,16 @@ http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/309?unique=2026-06-15+09%3A50%3A55.914779&access_token=21d8b6b2-8d4a-4c4e-9520-e3e8199f4677" group-title="Ukraine",MetalAlex
 http://kinowalk.hopto.org/metalalex_live
+#EXTINF:-1 tvg-name="MiTV Джеки Чан" group-title="Ukraine",MiTV Джеки Чан
+http://s2.00x00.es/10398/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="MiTV Леонид Гайдай" group-title="Ukraine",MiTV Леонид Гайдай
+http://s2.00x00.es/10391/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="MiTV Луи де Фюнес" group-title="Ukraine",MiTV Луи де Фюнес
+http://s2.00x00.es/10397/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="MiTV Улицы разбитых фонарей" group-title="Ukraine",MiTV Улицы разбитых фонарей
+http://s2.00x00.es/10394/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="MiTV Эльдар Рязанов" group-title="Ukraine",MiTV Эльдар Рязанов
+http://s2.00x00.es/10396/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/MM%20007%20HD.png" tvg-id="MM 007 HD" group-title="Ukraine",MM 007 HD
 https://live.uspeh.my/8327/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/MM%20Celebrity%20HD.png" tvg-id="MM Celebrity HD" group-title="Ukraine",MM Celebrity HD
@@ -1388,6 +1408,8 @@ http://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/ok-stendal_high/pla
 http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-stendal_high/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/okwernigerode.png" group-title="Ukraine",OK Wernigerode (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-wernigerode_high/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/347?unique=2026-07-28+12%3A11%3A30.141066&access_token=45e61d27-efa2-4e8c-a01e-05a8cbe39305" group-title="Ukraine",OldClip TV
+http://kinowalk.hopto.org/oldclip_live
 #EXTINF:-1 group-title="Ukraine",Onda Algeciras TV
 https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8
 #EXTINF:-1 group-title="Ukraine",Onda Valencia (720p)
@@ -1404,8 +1426,6 @@ https://w1.mediastreaming.it/orlertv/livestream/playlist.m3u8
 http://s2.00x00.es/10224/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",oxotaribalka
 http://85.117.61.84/oxotaribalka/index.m3u8
-#EXTINF:-1 group-title="Ukraine",Pannon RTV
-https://stream2.nmih.hu:4102/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ocMGZM6.png" group-title="Ukraine",PBS KET (720p)
 https://2-fss-1.streamhoster.com/pl_134/amlst:200914-1282960/chunklist.m3u8
 #EXTINF:-1 group-title="Ukraine",pes-i-ko
@@ -1554,10 +1574,10 @@ http://85.117.61.84/setanta3/index.m3u8
 http://kinowalk.hopto.org/severtv_live
 #EXTINF:-1 group-title="Ukraine",ShaidenRogue на свежем воздухе (14min)
 https://v88188.cdn-d1.com/a98567b9b4cfb4e139bf955377851dfcef86f0cd/video.drive-movie.com/contents/videos/12000/12918/12918fhd.mp4
-#EXTINF:-1 tvg-name="SHOT TV" group-title="Ukraine",SHOT TV
-http://s2.00x00.es/10217/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/SHOT%20TV.png" tvg-id="SHOT TV" group-title="Ukraine",SHOT TV
 https://live.uspeh.my/8358/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="SHOT TV" group-title="Ukraine",SHOT TV
+http://s2.00x00.es/10217/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",silkuniversal 🇬🇪
 http://85.117.61.84/silkuniversal/index.m3u8
 #EXTINF:-1 tvg-logo="https://kinowalk.hopto.org/web/image/218/128x128?unique=2026-02-24%2017:40:47.422997&access_token=f67f6256-bd3e-439b-93fd-6a635aa57fd4" group-title="Ukraine",Solo ink
@@ -1573,27 +1593,25 @@ https://live.uspeh.my/8235/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="Ukraine",Sports Grid
 https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-name="Star Cinema" group-title="Ukraine",Star Cinema
-http://s2.00x00.es/10189/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Star Cinema" group-title="Ukraine",Star Cinema
 http://s2.00x00.es/20954/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 group-title="Ukraine",Star cinema
-http://185.76.10.53:8080/srv5/star_sinema/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 tvg-name="Star Cinema" group-title="Ukraine",Star Cinema
+http://s2.00x00.es/10189/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Star Cinema HD" group-title="Ukraine",Star Cinema HD
-http://s2.00x00.es/10190/index.m3u8?token=0C0BB8C458E3
+http://s2.00x00.es/20955/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Star%20Cinema%20HD%20UA.png" tvg-id="Star Cinema HD" group-title="Ukraine",Star Cinema HD
 https://live.uspeh.my/8935/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Star Cinema HD" group-title="Ukraine",Star Cinema HD
-http://s2.00x00.es/20955/index.m3u8?token=0C0BB8C458E3
+http://s2.00x00.es/10190/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",STAR CINEMA HD
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Star%20Cinema%20HD%20UA.png" tvg-id="Star Cinema HD UA" group-title="Ukraine",Star Cinema HD UA
 https://live.uspeh.my/9330/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Star Family" group-title="Ukraine",Star Family
 http://s2.00x00.es/10191/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Star Family HD" group-title="Ukraine",Star Family HD
-http://s2.00x00.es/10192/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Star%20Family%20HD%20LV.png" tvg-id="Star Family HD" group-title="Ukraine",Star Family HD
 https://live.uspeh.my/8936/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="Star Family HD" group-title="Ukraine",Star Family HD
+http://s2.00x00.es/10192/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",STAR TV
 http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="START AIR" group-title="Ukraine",START AIR
@@ -1623,9 +1641,9 @@ https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u
 #EXTINF:-1 group-title="Ukraine",Stingray Hot Country
 https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 group-title="Ukraine",Stingray Karaoke
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=4591
-#EXTINF:-1 group-title="Ukraine",Stingray Karaoke
 https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="Ukraine",Stingray Karaoke
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4591
 #EXTINF:-1 group-title="Ukraine",Stingray Nothin' But 90s
 https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 group-title="Ukraine",Stingray Remember the 80s
@@ -1648,10 +1666,10 @@ https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/397?unique=2026-09-26+12%3A23%3A29.559068&access_token=a790e444-cc11-40ea-9c11-056bd845b688" group-title="Ukraine",STRIMACH
 http://kinowalk.hopto.org/strimach_live
-#EXTINF:-1 group-title="Ukraine",sts
-http://85.117.61.84/sts/index.m3u8
 #EXTINF:-1 group-title="Ukraine",STS
 http://185.46.16.239:8000/STS
+#EXTINF:-1 group-title="Ukraine",sts
+http://85.117.61.84/sts/index.m3u8
 #EXTINF:-1 group-title="Ukraine",STV HD
 https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Sumiko.png" tvg-id="Sumiko HD" group-title="Ukraine",Sumiko HD
@@ -1692,10 +1710,10 @@ https://streamer103.neterra.tv/thisisbulgaria/thisisbulgaria_HD.m3u8
 http://cdn.adultiptv.net/threesome.m3u8
 #EXTINF:-1 group-title="Ukraine",Tiankov FOLK
 https://streamer103.neterra.tv/tiankov-folk/tiankov-folk_SD.m3u8
-#EXTINF:-1 group-title="Ukraine",TiJi
-https://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8
 #EXTINF:-1 group-title="Ukraine",tiji
 http://85.117.61.84/tiji/index.m3u8
+#EXTINF:-1 group-title="Ukraine",TiJi
+https://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8
 #EXTINF:-1 group-title="Ukraine",Time Line
 https://timeline-samsung-uk.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/124?unique=2026-07-25+13%3A44%3A26.077501&access_token=f037e8a6-3dab-48b7-916a-625f52c1c10e" group-title="Ukraine",TimeToHorror
@@ -1740,10 +1758,10 @@ https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
 http://lb.streaming.sk/tvruzinov/stream/playlist.m3u8
 #EXTINF:-1 group-title="Ukraine",TV Torun
 http://217.173.176.107:1935/live/ngrp:tvk.stream_all/master.m3u8
-#EXTINF:-1 tvg-name="TV XXI" group-title="Ukraine",TV XXI
-http://s2.00x00.es/10148/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/TV%20XXI%20orig.png" tvg-id="TV XXI" group-title="Ukraine",TV XXI
 https://live.uspeh.my/8213/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="TV XXI" group-title="Ukraine",TV XXI
+http://s2.00x00.es/10148/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",TV1000
 https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
 #EXTINF:-1 group-title="Ukraine",TV1000 Action
@@ -1875,9 +1893,9 @@ http://s2.00x00.es/20936/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",V2 Beat HD
 https://abr.de1se01.v2beat.live/live/live6/chunks.m3u8
 #EXTINF:-1 group-title="Ukraine",V2BEAT
-https://abr.de1se01.v2beat.live/playlist.m3u8
-#EXTINF:-1 group-title="Ukraine",V2BEAT
 https://de1se01.v2beat.live/playlist.m3u8
+#EXTINF:-1 group-title="Ukraine",V2BEAT
+https://abr.de1se01.v2beat.live/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/363?unique=2026-08-18+07%3A20%3A13.536964&access_token=35a15753-cc7e-4388-b0fb-13285d78a8e6" group-title="Ukraine",VB-All-In-One
 http://kinowalk.hopto.org/vb-all-in-one_live
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/360?unique=2026-08-17+19%3A25%3A23.235022&access_token=1b8ca5d4-8179-43aa-88e1-736d7d141bc9" group-title="Ukraine",VB_EDH90sandDH90s
@@ -1950,48 +1968,48 @@ http://kinowalk.hopto.org/video_serial_live
 http://91.205.196.7:8000/play/a02j
 #EXTINF:-1 tvg-name="Viju TV1000" group-title="Ukraine",Viju TV1000
 http://s2.00x00.es/10101/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 group-title="Ukraine",viju TV1000 action
-http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
 #EXTINF:-1 tvg-name="Viju TV1000 Action" group-title="Ukraine",Viju TV1000 Action
 http://s2.00x00.es/10103/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Viju TV1000 Action HD" group-title="Ukraine",Viju TV1000 Action HD
-http://s2.00x00.es/10104/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 group-title="Ukraine",viju TV1000 action
+http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20Action%20HD.png" tvg-id="viju TV1000 action HD" group-title="Ukraine",viju TV1000 action HD
 https://live.uspeh.my/8049/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20HD.png" tvg-id="viju TV1000 HD" group-title="Ukraine",viju TV1000 HD
-https://live.uspeh.my/8048/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="Viju TV1000 Action HD" group-title="Ukraine",Viju TV1000 Action HD
+http://s2.00x00.es/10104/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Viju TV1000 HD" group-title="Ukraine",Viju TV1000 HD
 http://s2.00x00.es/10102/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20HD.png" tvg-id="viju TV1000 HD" group-title="Ukraine",viju TV1000 HD
+https://live.uspeh.my/8048/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Viju TV1000 Новелла" group-title="Ukraine",Viju TV1000 Новелла
 http://s2.00x00.es/10114/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0.png" tvg-id="viju TV1000 новелла HD" group-title="Ukraine",viju TV1000 новелла HD
 https://live.uspeh.my/8973/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-name="Viju TV1000 Русское HD" group-title="Ukraine",Viju TV1000 Русское HD
-http://s2.00x00.es/10106/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5%20orig.png" tvg-id="viju TV1000 русское HD" group-title="Ukraine",viju TV1000 русское HD
 https://live.uspeh.my/8050/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="Viju TV1000 Русское HD" group-title="Ukraine",Viju TV1000 Русское HD
+http://s2.00x00.es/10106/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Viju TV1000 Русское Кино" group-title="Ukraine",Viju TV1000 Русское Кино
 http://s2.00x00.es/10105/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="viju+ Comedy" group-title="Ukraine",viju+ Comedy
 http://s2.00x00.es/10119/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="viju+ Comedy HD" group-title="Ukraine",viju+ Comedy HD
 http://s2.00x00.es/10120/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 group-title="Ukraine",viju+ Comedy HD
-http://185.46.16.239:8000/VIP_Comedy
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Viju+%20Comedy%20HD%20orig.png" tvg-id="viju+ Comedy HD" group-title="Ukraine",viju+ Comedy HD
 https://live.uspeh.my/8108/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 group-title="Ukraine",viju+ Comedy HD
+http://185.46.16.239:8000/VIP_Comedy
 #EXTINF:-1 tvg-name="viju+ Megahit" group-title="Ukraine",viju+ Megahit
 http://s2.00x00.es/10117/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Viju+%20Megahit%20HD%20orig.png" tvg-id="viju+ Megahit HD" group-title="Ukraine",viju+ Megahit HD
-https://live.uspeh.my/8109/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="viju+ Megahit HD" group-title="Ukraine",viju+ Megahit HD
 http://s2.00x00.es/10118/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Viju+%20Megahit%20HD%20orig.png" tvg-id="viju+ Megahit HD" group-title="Ukraine",viju+ Megahit HD
+https://live.uspeh.my/8109/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="viju+ Premiere" group-title="Ukraine",viju+ Premiere
 http://s2.00x00.es/10115/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Viju+%20Premiere%20HD%20orig.png" tvg-id="viju+ Premiere HD" group-title="Ukraine",viju+ Premiere HD
-https://live.uspeh.my/8119/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="viju+ Premiere HD" group-title="Ukraine",viju+ Premiere HD
 http://s2.00x00.es/10116/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Viju+%20Premiere%20HD%20orig.png" tvg-id="viju+ Premiere HD" group-title="Ukraine",viju+ Premiere HD
+https://live.uspeh.my/8119/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="viju+ Serial" group-title="Ukraine",viju+ Serial
 http://s2.00x00.es/10121/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Viju+%20Serial%20HD%20orig.png" tvg-id="viju+ Serial HD" group-title="Ukraine",viju+ Serial HD
@@ -2024,6 +2042,8 @@ https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
 https://worcester.vod.castus.tv/live/ch1.m3u8
 #EXTINF:-1 group-title="Ukraine",WDR Koeln
 https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/master.m3u8
+#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/187?unique=2026-02-20+01%3A57%3A49.533570&access_token=446ac72a-eb3b-4c09-b508-817873730086" group-title="Ukraine",Wfliq
+http://kinowalk.hopto.org/wfliq_live
 #EXTINF:-1 group-title="Ukraine",X-Stream
 http://iptv.prosto.tv:7000/ch313/video.m3u8?secret=cledwwov
 #EXTINF:-1 group-title="Ukraine",XPTV1 (720p)
@@ -2054,8 +2074,6 @@ https://v.mover.uz/FduWmrcs_m.mp4
 https://s5.mvzd.ru/content/xz/k2/Aleksandr_Velikij_1956_x264_HDTVRip_720p_ClubTorrent_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/lx/ro/962_JPG_720x406.webp" group-title="Ukraine",Алиса в Пограничье (2020)
 https://s6.mvzd.ru/content/il/p7/Alice_in_Borderland_S02E01_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Аллея кошмаров (2021)
-https://s1.mvzd.ru/content/ni/gh/Nightmare_Alley_2021_WEB-DL_IVI_1080p-SOFCJ_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/45/62/4562596_JPG_720x406.webp" group-title="Ukraine",Амели (2001)
 https://s4.mvzd.ru/content/am/el/Amelie_2001_BDRip_1080p_Rus_Fre_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/jb/1e/451452145_JPG_720x406.webp" group-title="Ukraine",Американская история ужасов (2011)
@@ -2086,14 +2104,8 @@ https://s4.mvzd.ru/content/ba/gs/Bagsy_1991_1080p.m3u8
 https://s6.mvzd.ru/content/ik/pq/Bamblbi_Bumblebee_2018__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/y3/n5/wnd1Hhc5A6ey9C79l9Ymj72oacs-1920_720x406.webp" group-title="Ukraine",Банши (2013)
 https://s5.mvzd.ru/content/a7/6r/1x01_-_Pilotnyy_yepizod_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Барри Линдон (1975)
-https://s1.mvzd.ru/content/ba/rr/Barry_Lyndon_1975_BDRip_-_Rus_SV-Dubl__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Бездна (1989)
-https://s1.mvzd.ru/content/ab/ys/Abyss_1989_WEB-DL_1080p_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/r5/6l/1552693_JPG_720x406.webp" group-title="Ukraine",Безумие короля Георга (1994)
 https://s4.mvzd.ru/content/q8/pq/The_Madness_of_King_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Бекки Шарп (1935)
-https://s1.mvzd.ru/content/be/ck/Becky_Sharp_1935_rus_VO_eng_rus_sub_eng_sub__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Бел 3 HD
 https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/14/52/1452576_720x406.webp" group-title="Ukraine",Белая птица: Новое чудо (2023)
@@ -2120,12 +2132,12 @@ https://s5.mvzd.ru/content/c8/jz/One_Battle_After_Another_2025_1080p_scarfilm__1
 https://s5.mvzd.ru/content/zd/3w/Bitva_titanov_1981_BDRip_Dub_Most_Video_ORT_TV3_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Блеф 2026 США|Драма|Бойовик|Пригоди|Історичний
 https://calypso.tortuga.tw/content/stream/films/the.bluff.2026.webdl.1080p.uaflix.dvo_123150/hls/1080/index.m3u8
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%91%D0%BB%D0%BE%D0%BA%D0%B1%D0%B0%D1%81%D1%82%D0%B5%D1%80%20HD%20orig.png" tvg-id="Блокбастер HD" group-title="Ukraine",Блокбастер HD
-https://live.uspeh.my/8939/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-name="Блокбастер HD" group-title="Ukraine",Блокбастер HD
-http://s2.00x00.es/10197/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",Блокбастер HD
 http://185.76.10.53:8080/srv5/blokbaster_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 tvg-name="Блокбастер HD" group-title="Ukraine",Блокбастер HD
+http://s2.00x00.es/10197/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%91%D0%BB%D0%BE%D0%BA%D0%B1%D0%B0%D1%81%D1%82%D0%B5%D1%80%20HD%20orig.png" tvg-id="Блокбастер HD" group-title="Ukraine",Блокбастер HD
+https://live.uspeh.my/8939/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="Ukraine",Бобёр
 https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/05/b1/05b1c9de247340428ede6871383e_720x406.webp" group-title="Ukraine",Боги наверное сошли с ума  (1980)
@@ -2140,8 +2152,6 @@ https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
 https://s4.mvzd.ru/content/br/at/Bratya_Karamazovy_E01_1968_1080p_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/uq/2q/853_JPG_720x406.webp" group-title="Ukraine",Братья по оружию (2001)
 https://s4.mvzd.ru/content/d8/6f/Band_of_Brothers_E01_1080p_BDRip_6xRus_Eng_TeamHD_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Братья Супер Марио в кино (2023)
-https://s1.mvzd.ru/content/th/es/The_Super_Mario_Bros_Movie_2023_-_EniaHD_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/4c/c0/4cc0ace8394600570953a19ed50a7ea6_720x406.webp" group-title="Ukraine",Бронкская история (1993)
 https://s4.mvzd.ru/content/ab/ro/A_Bronx_Tale_1993_h264_BDRip_1080p_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/48/s2/4589632_JPG_720x406.webp" group-title="Ukraine",Бугония (2025)
@@ -2160,12 +2170,8 @@ http://185.46.16.239:8000/V_gostyakh_u_skazki
 https://s4.mvzd.ru/content/vd/zh/V_dzhaze_tolko_devushki_1959_x264_BDRip-kinozal_tv-HD_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/72/ct/all_720x406.webp" group-title="Ukraine",В долине Эла (2007)
 https://s5.mvzd.ru/content/ff/79/V_doline_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",В поисках Немо (2003)
-https://s1.mvzd.ru/content/fi/nd/Finding_Nemo_WEB-DL_KP_1080p-SOFCJ_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/2k/2n/1_12646_720x406.webp" group-title="Ukraine",В поле зрения (2011)
 https://s5.mvzd.ru/content/sp/29/Person_of_Interest_S02E01_HD_rus_LostFilm_TV_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",В сердце моря (2015)
-https://s1.mvzd.ru/content/vs/er/V_serdce_morya_1080p_Ton_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/xr/kj/452125_JPG_720x406.webp" group-title="Ukraine",В центре внимания (2015)
 https://s4.mvzd.ru/content/a6/46/Spotlight_2015_BDRip_1080p_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/f6/5a/f65a8b9d1c70e1cd9d35e0982fe15e54_706x397_720x406.webp" group-title="Ukraine",Вальдо (2021)
@@ -2198,10 +2204,6 @@ http://kinowalk.hopto.org/vhs90e_live
 https://s6.mvzd.ru/content/bl/fo/Kinds_of_Kindness_2024_1080p_ot_New-Team_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/c7/3q/85_JPG_720x406.webp" group-title="Ukraine",Вихрь (2021)
 https://s6.mvzd.ru/content/q6/kw/Vortex_2021_BDRip_1080p_seleZen_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Властелин колец: Братство Кольца (2001)
-https://s1.mvzd.ru/content/th/el/The_Lord_of_the_Rings-The_Fellowship_of_the_Ring_2001_Extended-Cut_BDR_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Властелин колец: Возвращение короля (2003)
-https://s1.mvzd.ru/content/vl/as/Vlastelin_Kolec_Vozvrazchenie_Korolya_2003_BDRip_Extended_by_Dalemake_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/8l/4w/AA1zmTL1_720x406.webp" group-title="Ukraine",Во все тяжкие (2008)
 https://s4.mvzd.ru/content/9x/kx/1_Pilotnaya_seriya_Pilot__1080p.m3u8
 #EXTINF:-1 tvg-name="Военное кино" group-title="Ukraine",Военное кино
@@ -2212,8 +2214,6 @@ https://s4.mvzd.ru/content/et/nx/Vozvrashenie_2006_x264_BDRip_1080p_1080p.m3u8
 https://s4.mvzd.ru/content/vo/in/Voin_2011_XviD_BDRip_IRONCLUB_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/lx/x8/78654156_JPG_720x406.webp" group-title="Ukraine",Война Чарли Уилсона (2007)
 https://s5.mvzd.ru/content/7k/lm/Voina_Charli_Uilsona_2007_x264_BDRip_1080p_-marcury_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Волшебник страны Оз (1939)
-https://s1.mvzd.ru/content/ki/no/kinozal_tv-HD_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Впритык (2010)
 https://s2.mvzd.ru/content/vp/ri/vprityk_-_Trim_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/n7/kx/50d58cd43e95455b3ca561dba18bc5fe_720x406.webp" group-title="Ukraine",Впусти меня (2008)
@@ -2244,22 +2244,6 @@ https://s4.mvzd.ru/content/sh/ot/Shot_Caller_2017_Lic_BDRip_1080p_ExKinoRay_1080
 https://s5.mvzd.ru/content/in/hc/Gambit_2012_BDRip_1080p_x264-CHD_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/58/az/452256_JPG_720x406.webp" group-title="Ukraine",Ганга Дин (1939)
 https://s5.mvzd.ru/content/84/n1/1939_Gunga_Din_torrents_ru__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Гарри Поттер и Дары Смерти. Часть 1 (2010)
-https://s1.mvzd.ru/content/ha/rr/Harry_Potter_and_the_Deathly_Hallows_Part_1_2010_WEB-DL_OKKO_SDR_2160p_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Гарри Поттер и Дары Смерти. Часть 2 (2011)
-https://s1.mvzd.ru/content/ga/rr/Garri_Potter_i_Dary_Smerti_Chast_2_2011_BDRip_1080p_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Гарри Поттер и Кубок огня (2005)
-https://s1.mvzd.ru/content/ha/rr/Harry_Potter_and_the_Goblet_of_Fire_Extended_Edition_v2_1_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Гарри Поттер и Орден Феникса (2007)
-https://s1.mvzd.ru/content/ha/rr/Harry_Potter_and_the_Order_of_the_Phoenix_2007_Open_Matte_1080p_WEB-DL_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Гарри Поттер и Принц-полукровка (2009)
-https://s1.mvzd.ru/content/ha/rr/Harry_Potter_and_the_Half-Blood_Prince_2009_WEB-DL_OKKO_SDR_2160p-SOFC_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Гарри Поттер и Тайная комната (2002)
-https://s1.mvzd.ru/content/20/02/2002_Garri_Potter_i_tai_naya_komnata_Extended_Cut_BDRip1080p_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Гарри Поттер и узник Азкабана (2004)
-https://s1.mvzd.ru/content/ha/rr/Harry_Potter_and_the_Prisoner_of_Azkaban_2004_WEB-DL_OKKO_SDR_2160p-SO_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Гарри Поттер и философский камень (2001)
-https://s1.mvzd.ru/content/20/01/2001_Garri_Potter_i_filosofskii_kamen_-_Extended_Cut_RUS_Dub_ENG_Orig__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/ge/no/genoc_3_720x406.webp" group-title="Ukraine",Геноцид по благословению Ватикана (1993)
 https://s4.mvzd.ru/content/ge/no/Genocid_3_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/dd/m6/a929cc97d5e03f2dfd42236a1d0c1741_720x406.webp" group-title="Ukraine",Генрих V: Битва при Азенкуре (1989)
@@ -2270,6 +2254,8 @@ https://s4.mvzd.ru/content/rf/2r/Heads_of_State_1__1080p.m3u8
 http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
 #EXTINF:-1 group-title="Ukraine",Гленгарри Глен Росс (Американцы) (1992)
 https://s3.mvzd.ru/content/gl/en/Glengarry_Glen_Ross_1992_BDRip_1080p_-Valegorov_1080p.m3u8
+#EXTINF:-1 group-title="Ukraine",Глубокое синее море (1999)
+https://s2.mvzd.ru/content/mo/re/more_-_Trim_-_Trim_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/1t/x1/852478_JPG_720x406.webp" group-title="Ukraine",Годзилла (1998)
 https://s5.mvzd.ru/content/15/kh/Godzilla_1998_x264_BDRip_AVC_-NovaLan_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/64/b4/64b4656198bd42f7addfcba718b0_720x406.webp" group-title="Ukraine",Гол! (2005)
@@ -2292,6 +2278,8 @@ https://s4.mvzd.ru/content/go/ra/Gora_so_zvukom_2_1080p.m3u8
 https://s5.mvzd.ru/content/ct/9f/The_Housemaid_2025_WEB-DL_1080p_H264_239Pu_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/25/26/252695855858475_JPG_720x406.webp" group-title="Ukraine",Город бога (2002)
 https://s4.mvzd.ru/content/ci/ty/City_of_God_2002_BDRip_1080p_HDR_1080p.m3u8
+#EXTINF:-1 group-title="Ukraine",Готика (2003)
+https://s2.mvzd.ru/content/go/ti/gotika_-_Trim_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Грабіжник за покликанням 2025 США|Біографія-Комедія/Ченнінґ Татум/дзеркало
 https://calypso.tortuga.tw/content/stream/films/roofman.2025.webdl.1080p.cinemaker.dub_119582/hls/1080/index.m3u8
 #EXTINF:-1 group-title="Ukraine",Гражданин-мститель (2026)
@@ -2362,22 +2350,20 @@ http://185.46.16.239:8000/Doktor
 https://s5.mvzd.ru/content/hk/q6/Doktor_Zhivago_1965_DivX_DVDRip_Kinozal_TV_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/0e/pt/Doktor_720x406.webp" group-title="Ukraine",Доктор Кто (2005-2023) (2005)
 https://s6.mvzd.ru/content/3e/nf/Doktor_kto_01_-_01_-_Roza_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Доктор Стрэндж (2016)
-https://s1.mvzd.ru/content/do/kt/Doktor_Stryendzh_2016_IMAX_WEB-DL_2160p_1__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Должное правосудие Палидо (2023)
 http://kinoleha.net/load/dolzhnoe-pravosudie-palido
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/64/r0/8985748965_JPG_720x406.webp" group-title="Ukraine",Дом из песка и тумана (2003)
 https://s5.mvzd.ru/content/uk/af/Dom_iz_peska_i_tumana_2003_x264_HDTVRip_1080p_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BC%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" tvg-id="Дом Кино" group-title="Ukraine",Дом Кино
-https://live.uspeh.my/8136/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Дом Кино" group-title="Ukraine",Дом Кино
 http://s2.00x00.es/10168/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BC%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" tvg-id="Дом Кино" group-title="Ukraine",Дом Кино
+https://live.uspeh.my/8136/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="Ukraine",Дом кино премиум
 http://185.76.10.53:8080/srv5/dom_kino_premium/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 tvg-name="Дом кино Премиум HD" group-title="Ukraine",Дом кино Премиум HD
-http://s2.00x00.es/10126/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BC%20%D0%9A%D0%B8%D0%BD%D0%BE%20%D0%9F%D1%80%D0%B5%D0%BC%D0%B8%D1%83%D0%BC%20HD%20orig.png" tvg-id="Дом Кино Премиум HD" group-title="Ukraine",Дом Кино Премиум HD
 https://live.uspeh.my/8313/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="Дом кино Премиум HD" group-title="Ukraine",Дом кино Премиум HD
+http://s2.00x00.es/10126/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",Домашний
 http://185.46.16.239:8000/Domashniy
 #EXTINF:-1 group-title="Ukraine",Домашний
@@ -2418,10 +2404,10 @@ http://kinowalk.hopto.org/vhs90s_live
 http://185.46.16.239:8000/Yevrokino
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%95%D0%B2%D1%80%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE%20HD%20orig.png" tvg-id="Еврокино" group-title="Ukraine",Еврокино
 https://live.uspeh.my/8034/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 group-title="Ukraine",ЕВРОКИНО HD
-http://91.205.196.7:8000/play/a02o
 #EXTINF:-1 tvg-name="Еврокино HD" group-title="Ukraine",Еврокино HD
 http://s2.00x00.es/10127/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 group-title="Ukraine",ЕВРОКИНО HD
+http://91.205.196.7:8000/play/a02o
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/219?unique=2026-07-23+16%3A39%3A04.724227&access_token=cf5c5b2b-3d45-492a-bd67-cb8b0f89396a" group-title="Ukraine",Егор Егорыч ))
 http://kinowalk.hopto.org/yegor_yegorych_live
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/ri/qc/Clipboard_09-24-2025_01_720x406.webp" group-title="Ukraine",Екатерина Великая
@@ -2448,8 +2434,6 @@ https://s4.mvzd.ru/content/zh/el/Zheleznij_Chelovek_2008_x264_BDRip_1080p__1080p
 https://s6.mvzd.ru/content/78/m3/ZHertvoprinoshenie_film_1986__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Живая планета
 http://185.46.16.239:8000/Zhivaya_Planeta
-#EXTINF:-1 group-title="Ukraine",Живи и дай умереть (1973)
-https://s1.mvzd.ru/content/00/7l/007_-_Live_and_Let_Die_ZHivi_i_dai_umeret_Russian_1973__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/th/el/The_Lives_of_Others_-_0_720x406.webp" group-title="Ukraine",Жизнь других (2006)
 https://s4.mvzd.ru/content/th/el/The_Lives_of_Others_2006_BDRip_1080p_envy__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/2k/3q/rEI1jsSTkdw_720x406.webp" group-title="Ukraine",Жизнь прекрасна (1997)
@@ -2480,8 +2464,6 @@ https://kinoleha.net/load/zasekrecheno?original
 https://s4.mvzd.ru/content/ya/ri/Kradushhiysya_tigr_zataivshiysya_drakon_Crouching_Tiger_Hidden_Dragon__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Затерянные в космосе (1998)
 https://s3.mvzd.ru/content/za/te/Zaterjannye_v_kosmose_1998_XviD_DVDRip_kinozal_tv_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Зверопой (2016)
-https://s1.mvzd.ru/content/si/ng/Sing_2016_1080p_BluRay_Rus_Ukr_Eng-HDCLUB_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/25/89/2589632_JPG_720x406.webp" group-title="Ukraine",Звук свободы (2023)
 https://s4.mvzd.ru/content/zv/uk/Zvuk_svobodyi_2023_BDRip_1080p_ELEKTRI4KA_UNIONGANG_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/61/oj/6b3c5acc8443c5d13aa2012bb29c58740c20830969a48dda38340fa10a207674_37897_720x406.webp" group-title="Ukraine",Звуки музыки (1965)
@@ -2510,8 +2492,6 @@ http://185.57.68.33/40/index.m3u8
 https://s5.mvzd.ru/content/hj/2z/Zimnii_gost_1997_XviD_DVDRip_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Змеиный полет (2006)
 https://s3.mvzd.ru/content/zm/ei/Zmeinyi_polet_2006_XviD_DVDRip_HDRip_-Kinozal_TV_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Знахарь (1992)
-https://s1.mvzd.ru/content/me/di/Medicine_Man_1992_720p_WEB-DL_Rus_Eng_HDCLUB_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Золотая коллекция
 http://85.117.61.84/mosfilm/index.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/li/ho/lihora_720x406.webp" group-title="Ukraine",Золотая лихорадка (1925)
@@ -2564,20 +2544,18 @@ https://s5.mvzd.ru/content/94/mb/Illyuziya_obmana_3_1__1080p.m3u8
 https://s5.mvzd.ru/content/9u/03/Imperator_I_Ubiica_1998_DVDRip_All_Films_RG_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",ИНДИАНА ДЖ0НС И К0ЛЕС0 СУДЬБЫ 2023
 https://kinoleha.net/player/indiana-dzhons-5.mp4?original
-#EXTINF:-1 tvg-name="Индийское кино" group-title="Ukraine",Индийское кино
-http://s2.00x00.es/10133/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BD%D0%B4%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" tvg-id="ИНДИЙСКОЕ КИНО" group-title="Ukraine",ИНДИЙСКОЕ КИНО
 https://live.uspeh.my/8038/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="Ukraine",ИНДИЙСКОЕ КИНО
 http://91.205.196.7:8000/play/a02q
+#EXTINF:-1 tvg-name="Индийское кино" group-title="Ukraine",Индийское кино
+http://s2.00x00.es/10133/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BD%D0%B4%D0%B8%D1%8F%20HD.png" tvg-id="Индия" group-title="Ukraine",Индия
 https://live.uspeh.my/8155/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="Ukraine",ИНДИЯ
 http://91.205.196.7:8000/play/a02r
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/9g/dr/78525_JPG_720x406.webp" group-title="Ukraine",Истребитель демонов: Поезд «Бесконечный» (2020)
 https://s6.mvzd.ru/content/dq/za/Istrebitel_demonov_Poezd_Beskonechnyy_2020_Kimetsu_no_Yaiba_Movie_Muge_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Исход (1960)
-https://s1.mvzd.ru/content/ex/od/Exodus_1960_BDRip_2_18_MetionInka__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/89/65/896525_JPG_720x406.webp" group-title="Ukraine",Исчезнувшая (2014)
 https://s4.mvzd.ru/content/go/ne/Gone_Girl_2014_x264_BDRip_1080p_ExKinoRay_1080p.m3u8
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/396?unique=2026-09-24+19%3A57%3A51.509738&access_token=d3adaef7-f195-40f4-9f8f-90946394df57" group-title="Ukraine",Йохан грохан
@@ -2594,14 +2572,12 @@ https://live.uspeh.my/9326/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 https://s6.mvzd.ru/content/hn/1e/_KABINET_DOKTORA_KALIGARI_1920__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Казахстан 24
 https://stream8.cinerama.uz/1408/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Ukraine",Казино (1995)
-https://s1.mvzd.ru/content/ca/si/Casino_720p_AC3_5_1_x264_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/47/46/4746830_720x406.webp" group-title="Ukraine",Как прогулять школу с пользой (2017)
 https://s4.mvzd.ru/content/le/co/LecolebuissonniereBDRip1080p_1080p.m3u8
-#EXTINF:-1 tvg-name="Камеди HD" group-title="Ukraine",Камеди HD
-http://s2.00x00.es/10203/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B0%D0%BC%D0%B5%D0%B4%D0%B8%20HD%20orig.png" tvg-id="Камеди HD" group-title="Ukraine",Камеди HD
 https://live.uspeh.my/8942/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="Камеди HD" group-title="Ukraine",Камеди HD
+http://s2.00x00.es/10203/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",КАМИН
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=83
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/mh/y4/7b52edb8304cc8182be0e6d1c458c034_720x406.webp" group-title="Ukraine",Камо грядеши (2001)
@@ -2618,24 +2594,24 @@ https://marionetka.com/player/kanikuly-naemnogo-ubijcy.mp4
 https://s4.mvzd.ru/content/ca/pt/Captain_Marvel_2019_BDRip_1080p_seleZen_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/ea/8c/cap_720x406.webp" group-title="Ukraine",Капитан Тома Санкара (2012)
 https://s4.mvzd.ru/content/ca/pi/Capitaine_Thomas_Sankara_2012__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",КАРУСЕЛЬ
-http://185.46.16.239:8000/Karusel
 #EXTINF:-1 group-title="Ukraine",Карусель
 https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8
 #EXTINF:-1 group-title="Ukraine",Карусель
-http://5.188.221.43:8080/play/karusel
-#EXTINF:-1 group-title="Ukraine",Карусель
 http://31.131.141.195:8000/play/1080/index.m3u8
+#EXTINF:-1 group-title="Ukraine",КАРУСЕЛЬ
+http://185.46.16.239:8000/Karusel
+#EXTINF:-1 group-title="Ukraine",Карусель
+http://5.188.221.43:8080/play/karusel
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/mp/qq/AQACR1fuWKRtNRn5YMusmfOzU6vFzSZoEFitIO_sAakUQbcONJR2XsoB3opsjtJVJctI4j_2_720x406.webp" group-title="Ukraine",Кейпоп-охотницы на демонов (2025)
 https://s5.mvzd.ru/content/9n/3m/KPop_Demon_Hunters_2025_1080p_WEB_h264_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/aj/nu/MV5BNzlmOGNiZjgtOWZhNy00M2NhLWExMWQtMmJhZGZkMmUxZTY4XkEyXkFqcGc_V1__720x406.webp" group-title="Ukraine",Кинг Конг (1933)
 https://s6.mvzd.ru/content/o4/xq/King_Kong_1933_BDRip_1080p_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/up/ym/5555562156_JPG_720x406.webp" group-title="Ukraine",Кинг Конг (1976)
 https://s6.mvzd.ru/content/tp/ji/King-Kong_King_Kong_1976_BDRip-HEVC_1080p_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%B5%D0%BA%D0%BE%20HD.png" tvg-id="КИНЕКО" group-title="Ukraine",КИНЕКО
-https://live.uspeh.my/8370/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="КИНЕКО" group-title="Ukraine",КИНЕКО
 http://s2.00x00.es/10220/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%B5%D0%BA%D0%BE%20HD.png" tvg-id="КИНЕКО" group-title="Ukraine",КИНЕКО
+https://live.uspeh.my/8370/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="КИНЕКО HD" group-title="Ukraine",КИНЕКО HD
 http://s2.00x00.es/10221/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%B5%D0%BA%D0%BE%20HD.png" tvg-id="КИНЕКО HD" group-title="Ukraine",КИНЕКО HD
@@ -2650,12 +2626,12 @@ http://s2.00x00.es/10234/index.m3u8?token=0C0BB8C458E3
 http://s2.00x00.es/10241/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",Кино и Жизнь
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=5Z6XUiXTN5xFPAFfg02tVQ&e=2077359309&scheme=https
-#EXTINF:-1 group-title="Ukraine",Кино ТВ
-http://185.46.16.239:8000/Kino_TV
 #EXTINF:-1 tvg-name="Кино ТВ" group-title="Ukraine",Кино ТВ
 http://s2.00x00.es/10151/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%20%D0%A2%D0%92%20HD%20orig.png" tvg-id="Кино ТВ" group-title="Ukraine",Кино ТВ
 https://live.uspeh.my/8207/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 group-title="Ukraine",Кино ТВ
+http://185.46.16.239:8000/Kino_TV
 #EXTINF:-1 group-title="Ukraine",Кино- Последний концерт в Лужниках
 https://v2.catcast.tv/videos/ch40908/171120210453_112762/video.mp4
 #EXTINF:-1 tvg-name="КиноБоевик HD KZ" group-title="Ukraine",КиноБоевик HD KZ
@@ -2666,12 +2642,12 @@ http://s2.00x00.es/10236/index.m3u8?token=0C0BB8C458E3
 http://s2.00x00.es/10237/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",Киножелезо
 https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=nmkId_cU817B7ylCk-2jeQ&e=2077359308&scheme=https
-#EXTINF:-1 tvg-name="Кинокомедия" group-title="Ukraine",Кинокомедия
-http://s2.00x00.es/10134/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",Кинокомедия
 http://185.46.16.239:8000/Fox_HD
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20HD.png" tvg-id="КИНОКОМЕДИЯ" group-title="Ukraine",КИНОКОМЕДИЯ
 https://live.uspeh.my/8042/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="Кинокомедия" group-title="Ukraine",Кинокомедия
+http://s2.00x00.es/10134/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Кинокомедия HD" group-title="Ukraine",Кинокомедия HD
 http://s2.00x00.es/10135/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Kinokult.png" tvg-id="КИНОКУЛЬТ HD" group-title="Ukraine",КИНОКУЛЬТ HD
@@ -2680,16 +2656,16 @@ https://live.uspeh.my/9469/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=U83AZ3dMFkHAL4J3YirS1A&e=2077359308&scheme=https
 #EXTINF:-1 group-title="Ukraine",Киномикс
 http://185.46.16.239:8000/Fox_Life_HD
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D1%81%20HD.png" tvg-id="КИНОМИКС" group-title="Ukraine",КИНОМИКС
-https://live.uspeh.my/8040/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Киномикс" group-title="Ukraine",Киномикс
 http://s2.00x00.es/10136/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 group-title="Ukraine",КИНОМИКС HD
-http://91.205.196.7:8000/play/a02k
-#EXTINF:-1 group-title="Ukraine",Киномикс HD
-http://93.170.254.17/Kinomiks/index.m3u8
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D1%81%20HD.png" tvg-id="КИНОМИКС" group-title="Ukraine",КИНОМИКС
+https://live.uspeh.my/8040/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Киномикс HD" group-title="Ukraine",Киномикс HD
 http://s2.00x00.es/10137/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 group-title="Ukraine",Киномикс HD
+http://93.170.254.17/Kinomiks/index.m3u8
+#EXTINF:-1 group-title="Ukraine",КИНОМИКС HD
+http://91.205.196.7:8000/play/a02k
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/303?unique=2026-05-22+10%3A23%3A31.311706&access_token=988ea5ef-296b-4c20-a38a-cb90605c7a89" group-title="Ukraine",Киномульт_HD
 http://kinowalk.hopto.org/kinomult_hd_live
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%20HD%20orig.png" tvg-id="Кинопоказ" group-title="Ukraine",Кинопоказ
@@ -2700,32 +2676,32 @@ http://s2.00x00.es/10110/index.m3u8?token=0C0BB8C458E3
 http://185.76.10.53:8080/srv5/nash_kinopokaz_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D1%80%D0%B5%D0%BC%D1%8C%D0%B5%D1%80%D0%B0%20HD%20orig.png" tvg-id="КИНОПРЕМЬЕРА" group-title="Ukraine",КИНОПРЕМЬЕРА
 https://live.uspeh.my/8199/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-name="Кинопремьера HD" group-title="Ukraine",Кинопремьера HD
-http://s2.00x00.es/10167/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",КИНОПРЕМЬЕРА HD
 http://91.205.196.7:8000/play/a02m
+#EXTINF:-1 tvg-name="Кинопремьера HD" group-title="Ukraine",Кинопремьера HD
+http://s2.00x00.es/10167/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Киносат" group-title="Ukraine",Киносат
+http://s2.00x00.es/10200/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",КИНОСАТ
 http://5.188.221.43:8080/play/kinosat
 #EXTINF:-1 group-title="Ukraine",Киносат
 https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
-#EXTINF:-1 tvg-name="Киносат" group-title="Ukraine",Киносат
-http://s2.00x00.es/10200/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Киносвидание" group-title="Ukraine",Киносвидание
+http://s2.00x00.es/10138/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",Киносвидание
 https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%81%D0%B2%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20HD.png" tvg-id="КИНОСВИДАНИЕ" group-title="Ukraine",КИНОСВИДАНИЕ
 https://live.uspeh.my/8041/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-name="Киносвидание" group-title="Ukraine",Киносвидание
-http://s2.00x00.es/10138/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносемья" group-title="Ukraine",Киносемья
-http://s2.00x00.es/10139/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%81%D0%B5%D0%BC%D1%8C%D1%8F%20HD%20orig.png" tvg-id="КИНОСЕМЬЯ" group-title="Ukraine",КИНОСЕМЬЯ
 https://live.uspeh.my/8047/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="Киносемья" group-title="Ukraine",Киносемья
+http://s2.00x00.es/10139/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Киносемья HD" group-title="Ukraine",Киносемья HD
 http://s2.00x00.es/10140/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносерия" group-title="Ukraine",Киносерия
-http://s2.00x00.es/10141/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%81%D0%B5%D1%80%D0%B8%D1%8F%20orig.png" tvg-id="КИНОСЕРИЯ" group-title="Ukraine",КИНОСЕРИЯ
 https://live.uspeh.my/8043/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="Киносерия" group-title="Ukraine",Киносерия
+http://s2.00x00.es/10141/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Киносерия HD" group-title="Ukraine",Киносерия HD
 http://s2.00x00.es/10142/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="КиноТВ HD" group-title="Ukraine",КиноТВ HD
@@ -2742,10 +2718,10 @@ http://s2.00x00.es/10186/index.m3u8?token=0C0BB8C458E3
 https://live.uspeh.my/8357/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Киноужас HD" group-title="Ukraine",Киноужас HD
 http://s2.00x00.es/10187/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%85%D0%B8%D1%82%20HD.png" tvg-id="КИНОХИТ" group-title="Ukraine",КИНОХИТ
-https://live.uspeh.my/8039/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Кинохит" group-title="Ukraine",Кинохит
 http://s2.00x00.es/10143/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%85%D0%B8%D1%82%20HD.png" tvg-id="КИНОХИТ" group-title="Ukraine",КИНОХИТ
+https://live.uspeh.my/8039/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Кинохит HD" group-title="Ukraine",Кинохит HD
 http://s2.00x00.es/10144/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/q8/uk/chintatown_720x406.webp" group-title="Ukraine",Китайский квартал (1974)
@@ -2758,8 +2734,6 @@ https://live.uspeh.my/9487/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 https://s4.mvzd.ru/content/kl/au/Klaus_2019_WEBRip_2160p_HDR_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/c1/uz/23232_JPG_720x406.webp" group-title="Ukraine",Клеопатра (1963)
 https://s5.mvzd.ru/content/tr/8b/Kleopatra_1963_DivX_DVDRip_BestVideo_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Клиент (1994)
-https://s1.mvzd.ru/content/kl/ie/Klient_-_The_Client_-_1994_-_BDRip_--_STarankov_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/rb/2n/4125_JPG_720x406.webp" group-title="Ukraine",Клиника (2001)
 https://s4.mvzd.ru/content/5p/n8/Scrubs_S08E01_My_Jerks_BDRip1080p_MTV_TVSHOWS_ENG__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/52/14/521458632_JPG_720x406.webp" group-title="Ukraine",Клод Леви-Стросс о себе (2008)
@@ -2768,14 +2742,10 @@ https://s4.mvzd.ru/content/cl/au/Claude_Levi-Strauss_par_lui-meme_2008__1080p.m3
 https://s5.mvzd.ru/content/rc/wo/CBGB_2013_Blu_Ray_1080p_CINEMANIA_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/25/25/25258625_JPG_720x406.webp" group-title="Ukraine",Княжество Сербия (2008)
 https://s4.mvzd.ru/content/kn/ya/Knyazhestvo_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Кобра (1986)
-https://s1.mvzd.ru/content/co/br/Cobra_HD__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Коллекторы 2 2020 (Скотт Эдкинс)
 https://marionetka.com/player/kollektory-2.mp4
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/192?unique=2026-02-20+01%3A57%3A49.533570&access_token=ddceadcf-536e-4f7e-bada-af7e41a2c1e4" group-title="Ukraine",КОМЕДИИ 24/7
 http://kinowalk.hopto.org/cmexye4ku_live
-#EXTINF:-1 tvg-name="Комедийное HD" group-title="Ukraine",Комедийное HD
-http://s2.00x00.es/10205/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D0%B9%D0%BD%D0%BE%D0%B5%20HD%20orig.png" tvg-id="Комедийное HD" group-title="Ukraine",Комедийное HD
 https://live.uspeh.my/8323/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20orig.png" tvg-id="Комедия" group-title="Ukraine",Комедия
@@ -2784,8 +2754,6 @@ https://live.uspeh.my/8648/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 https://s6.mvzd.ru/content/8z/ki/Komnata_The_Room_2003__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Конец света (1999)
 https://s2.mvzd.ru/content/ko/ne/konec_-_Trim_1080p.m3u8
-#EXTINF:-1 tvg-name="Конкурент. Волинь" group-title="Ukraine",Конкурент. Волинь
-http://s2.00x00.es/10642/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",Коп с чёрным поясом 2024 Южная Корея
 https://marionetka.com/player/kop-s-chernym-poyasom.mp4
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/4b/jd/7452202_JPG_720x406.webp" group-title="Ukraine",Королева (2005)
@@ -2798,8 +2766,6 @@ https://s5.mvzd.ru/content/rt/cz/Korolevskij_roman_2012_x264_BDRip_1080p_fanatus
 https://s5.mvzd.ru/content/m4/mw/Korol_Anglii_film_2019__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/pm/uc/78552_JPG_720x406.webp" group-title="Ukraine",Король вне закона (2018)
 https://s5.mvzd.ru/content/il/ej/Outlaw_King_2018_1080p_WEBRip_Rus_Eng_EniaHD_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Король комедии (1982)
-https://s1.mvzd.ru/content/th/ek/The_King_of_Comedy_1982_-_Rutracker_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/ve/ga/Vegas_720x406.webp" group-title="Ukraine",Король Ральф
 https://s4.mvzd.ru/content/ko/ro/Korol_Ralf_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/is/at/14785258_JPG_720x406.webp" group-title="Ukraine",Король Талсы (2022)
@@ -2814,20 +2780,8 @@ https://s4.mvzd.ru/content/me/an/Mean_Machine_2001_HDRip_1080p.m3u8
 https://s3.mvzd.ru/content/ko/sh/Koshki_Myshki_2006_XviD_DVDRip_BDRip_-HQ-Video_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20orig.png" tvg-id="Красная Линия" group-title="Ukraine",Красная Линия
 https://live.uspeh.my/8390/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 group-title="Ukraine",Красный скорпион (1988)
-https://s1.mvzd.ru/content/kr/as/Krasnyi_skorpion_Red_Scorpion_1988_BDRip_720p_DVO_AVO_Eng_Subs_-HQFans_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/mv/5b/MV5BNjBlODJlZmMtOWViMC00ZDNhLTk5MzItZjZiMjQ2NzliOWVlXkEyXkFqcGc_V1__720x406.webp" group-title="Ukraine",Красота по-американски (1999)
 https://s4.mvzd.ru/content/kr/as/Krasota_po_amerikanski_1999_XviD_DVDRip_BDRip__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Крепкий орешек (1988)
-https://s1.mvzd.ru/content/kr/ep/Krepkii_oreshek_1_1988_1080p_BD_Remux_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Крепкий орешек 2 (1990)
-https://s1.mvzd.ru/content/kr/ep/Krepkii_oreshek_2_1990_1080p_BD_Remux_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Крепкий орешек 3: Возмездие (1995)
-https://s1.mvzd.ru/content/kr/ep/Krepkii_oreshek_3_1995_1080p_BD_Remux_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Крепкий орешек 4.0 (2007)
-https://s1.mvzd.ru/content/kr/ep/Krepkii_oreshek_4_2007_1080p_BD_Remux_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Крид: Наследие Рокки (2015)
-https://s1.mvzd.ru/content/kr/id/Krid_Nasledie_Rokki_1080p.m3u8
 #EXTINF:-1 tvg-name="Криминальное HD" group-title="Ukraine",Криминальное HD
 http://s2.00x00.es/10227/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/li/nd/linda-kozlowski-and-paul-hogan-in-crocodile-dundee-2_42_720x406.webp" group-title="Ukraine",Крокодил Данди (1986)
@@ -2886,8 +2840,6 @@ https://s5.mvzd.ru/content/rf/sw/Good_Bye_Lenin_1__1080p.m3u8
 https://s5.mvzd.ru/content/gf/jl/Lenin_Poezd_1_serija_iz_2_1988_XviD_DVDRip_fenixclub_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/b3/hu/cnbx_720x406.webp" group-title="Ukraine",Лило и Стич (2025)
 https://s4.mvzd.ru/content/bf/kc/Lilo_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Ловец снов (2003)
-https://s1.mvzd.ru/content/lo/ve/Lovec_snov_2003_WEB-DLRip_Open_Matte__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/yi/hn/569596_JPG_720x406.webp" group-title="Ukraine",Луна 44 (1990)
 https://s5.mvzd.ru/content/as/kb/Moon_44_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/96/51/96514563_JPG_720x406.webp" group-title="Ukraine",Лунная афера (2015)
@@ -2900,10 +2852,10 @@ https://s2.mvzd.ru/content/lv/yd/Lvy_dlja_jagnjat_2007_x264_BDRip_1080p_kinozal_
 https://live.uspeh.my/8310/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Любимое Кино" group-title="Ukraine",Любимое Кино
 http://s2.00x00.es/10149/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9B%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" tvg-id="Любимое кино HD" group-title="Ukraine",Любимое кино HD
-https://live.uspeh.my/8946/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Любимое Кино HD" group-title="Ukraine",Любимое Кино HD
 http://s2.00x00.es/10150/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9B%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" tvg-id="Любимое кино HD" group-title="Ukraine",Любимое кино HD
+https://live.uspeh.my/8946/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/qw/kp/7525_JPG_720x406.webp" group-title="Ukraine",Любовное настроение (2000)
 https://s4.mvzd.ru/content/2n/db/Ljubovnoe_nastrojenie_2000_DivX_DVDRip-BestVideo_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/kd/pf/42715_720x406.webp" group-title="Ukraine",Любовь (2012)
@@ -2924,8 +2876,6 @@ https://s5.mvzd.ru/content/x5/ns/Maltijskij_sokol_1941_XviD_BDRip_HQ-ViDEO_1080p
 https://s4.mvzd.ru/content/ma/lc/Malchik_v_polosatoj_pizhame_2008_x264_BDRip_1080p-maks1979_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/rg/q1/4545_JPG_720x406.webp" group-title="Ukraine",Манчестер у моря (2016)
 https://s6.mvzd.ru/content/pk/u1/Manchester_u_morya_Manchester_by_the_Sea_2016__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Мария-Антуанетта (2005)
-https://s1.mvzd.ru/content/ma/ri/Marie_Antoinette_2006_BDRip-AVC_Rus_Eng_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/86/or/alm3d73etj_720x406.webp" group-title="Ukraine",Марти Великолепный (2025)
 https://s5.mvzd.ru/content/yn/ng/Marty_Supreme_2025_1080p_AMZN_WEB-DL_DDP5_1_H_264_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/6o/b5/2485_JPG_720x406.webp" group-title="Ukraine",Мартовские иды (2011)
@@ -2938,24 +2888,16 @@ http://s2.00x00.es/20932/index.m3u8?token=0C0BB8C458E3
 http://195.189.60.253/mason_tv_hd/video.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/aq/bg/954178_JPG_720x406.webp" group-title="Ukraine",Мастер (2012)
 https://s4.mvzd.ru/content/in/od/The_Master_2012_1080p_BluRay_2xRus_Eng_HDCLUB-Skazhutin_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Матрица (1999)
-https://s1.mvzd.ru/content/ma/tr/Matrica_1999_WEB-DL_2160p_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Матрица: Воскрешение (2021)
-https://s1.mvzd.ru/content/ma/tr/Matrica_Voskreshenie_-_The_Matrix_Resurrections_2021_BDRemux_1080p_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Матрица: Перезагрузка (2003)
-https://s1.mvzd.ru/content/ma/tr/Matrica_Perezagruzka_2003_WEB-DL_2160p_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Матрица: Революция (2003)
-https://s1.mvzd.ru/content/ma/tr/Matrica_Revolyuciya_-_The_Matrix_Revolutions_2003_Open_Matte_-_LORDKIL_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Матч TV
 http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 group-title="Ukraine",МАТЧ ПЛАНЕТА
 http://91.205.196.7:8000/play/a02u
 #EXTINF:-1 group-title="Ukraine",Матч ТВ
+https://flussonic.mkpnet.ru/tv-d3098523a4409835/video.m3u8
+#EXTINF:-1 group-title="Ukraine",Матч ТВ
 http://5.188.221.43:8080/play/match
 #EXTINF:-1 group-title="Ukraine",Матч ТВ
 http://185.46.16.239:8000/Match_TV
-#EXTINF:-1 group-title="Ukraine",Матч ТВ
-https://flussonic.mkpnet.ru/tv-d3098523a4409835/video.m3u8
 #EXTINF:-1 group-title="Ukraine",МАТЧ ФУТБОЛ 1 HD
 http://91.205.196.7:8000/play/a02z
 #EXTINF:-1 group-title="Ukraine",МАТЧ ФУТБОЛ 2 HD
@@ -3038,12 +2980,12 @@ https://s2.mvzd.ru/content/av/en/Avengers_Endgame_2019_IMAX_1080p.m3u8
 https://s2.mvzd.ru/content/ms/ti/mstiteli_-_Trim_1080p.m3u8
 #EXTINF:-1 tvg-name="МТМ (Запоріжжя)" group-title="Ukraine",МТМ (Запоріжжя)
 http://s2.00x00.es/10646/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20HD%20orig.png" tvg-id="МУЖСКОЕ КИНО" group-title="Ukraine",МУЖСКОЕ КИНО
-https://live.uspeh.my/8070/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Мужское кино" group-title="Ukraine",Мужское кино
 http://s2.00x00.es/10180/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",Мужское кино
 http://185.76.10.53:8080/srv5/interesnoetv/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20HD%20orig.png" tvg-id="МУЖСКОЕ КИНО" group-title="Ukraine",МУЖСКОЕ КИНО
+https://live.uspeh.my/8070/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="Ukraine",МУЖСКОЕ КИНО HD
 http://91.205.196.7:8000/play/a02n
 #EXTINF:-1 tvg-name="Мужское кино HD" group-title="Ukraine",Мужское кино HD
@@ -3059,37 +3001,25 @@ http://s2.00x00.es/20940/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",МузТВ
 http://185.46.16.239:8000/Muz_TV
 #EXTINF:-1 group-title="Ukraine",Мульт
-https://flussonic.mkpnet.ru/tv-c8b065a591077c26/video.m3u8
-#EXTINF:-1 group-title="Ukraine",Мульт
 http://185.46.16.239:8000/Mult
+#EXTINF:-1 group-title="Ukraine",Мульт
+https://flussonic.mkpnet.ru/tv-c8b065a591077c26/video.m3u8
 #EXTINF:-1 group-title="Ukraine",Мульт HD
 http://185.46.16.239:8000/Mir_24
 #EXTINF:-1 group-title="Ukraine",Мультиландия
 https://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/171?unique=2026-02-20+01%3A57%3A49.533570&access_token=0ca348ad-f5c6-4d8d-9c81-43a5349f75f9" group-title="Ukraine",Мы из 90-х
 http://kinowalk.hopto.org/miiz90x_live
-#EXTINF:-1 group-title="Ukraine",Мыс страха (1991)
-https://s1.mvzd.ru/content/my/ss/Mys_straha_Cape_Fear_1991_BDRip_720p_-CtrlHD_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/5p/37/7415_JPG_720x406.webp" group-title="Ukraine",Мыслить как преступник: Эволюция (2022)
 https://s6.mvzd.ru/content/by/xt/Criminal_Minds_S17E01_Gold_Star_REPACK_1080p_AMZN_WEB-DL_DDP5_1_Atmos__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/j6/8c/26263232_JPG_720x406.webp" group-title="Ukraine",Мышь (2021)
 https://s5.mvzd.ru/content/ld/16/Mysh_1_seriya_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Мэверик (1994)
-https://s1.mvzd.ru/content/ma/ve/Maverick_1994_BDRip_1080_7xRus_Eng_1__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Мэг Два (2023)
 https://kinoleha.net/player/myeg-2.mp4?original
 #EXTINF:-1 group-title="Ukraine",Міністерство неджентльменської війни 2024
 https://calypso.tortuga.tw/content/stream/films/the_ministry_of_ungentlemanly_warfare_2024_webdl_1080p_97765/hls/1080/index.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/gp/k8/444-14_5__720x406.webp" group-title="Ukraine",На север через северо-запад (1959)
 https://s6.mvzd.ru/content/mr/nm/Na_sever_cherez_severo-zapad_film_1959__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Наемные убийцы (1995)
-https://s1.mvzd.ru/content/as/sa/Assassins_1995_BDRip-AVC_1__1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/tu/mb/tumblr_38428a8565f77a4d02b68335af32f232_5097b189_1280_720x406.webp" group-title="Ukraine",Назад в будущее (1985)
-https://s1.mvzd.ru/content/ba/ck/Back_to_the_Future_-_Greater_Scott_Edition_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/tu/mb/tumblr_e5348347cd47f262956b0f85523baae2_ed359fae_1280_720x406.webp" group-title="Ukraine",Назад в будущее 2 (1989)
-https://s1.mvzd.ru/content/ba/ck/Back_to_the_Future_-_Part_II_-_More_Roads_Edition_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/tu/mb/tumblr_ecf9af7d815df2aee170b256c3b31964_5e55aa2d_1280_720x406.webp" group-title="Ukraine",Назад в будущее 3 (1990)
-https://s1.mvzd.ru/content/ba/ck/Back_to_the_Future_-_Part_III_-_For_A_Few_Minutes_More_480p.m3u8
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/203?unique=2026-02-24+17%3A40%3A47.422997&access_token=0b4aaf86-06ac-49d3-832e-1f54409ec935" group-title="Ukraine",Назад в СССР
 http://kinowalk.hopto.org/backtotheussr_live
 #EXTINF:-1 group-title="Ukraine",Нано ТВ
@@ -3101,9 +3031,9 @@ https://marionetka.com/player/naslednica.mp4
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/cd/4d/3652156_JPG_720x406.webp" group-title="Ukraine",Настоящий детектив (2014)
 https://s5.mvzd.ru/content/p0/s9/Nastoyashhiy_detektiv_-_01_seriya_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Наука 2.0
-http://vod.tuva.ru/nauka2/index.m3u8
-#EXTINF:-1 group-title="Ukraine",Наука 2.0
 http://185.46.16.239:8000/Nauka_2.0
+#EXTINF:-1 group-title="Ukraine",Наука 2.0
+http://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1 tvg-name="Наш Кинопоказ HD" group-title="Ukraine",Наш Кинопоказ HD
 http://s2.00x00.es/10199/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%20%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%20HD%20orig.png" tvg-id="Наш Кинопоказ HD" group-title="Ukraine",Наш Кинопоказ HD
@@ -3128,10 +3058,6 @@ http://91.205.196.7:8000/play/a03k
 http://s2.00x00.es/10169/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="НАШЕ Ретро HD" group-title="Ukraine",НАШЕ Ретро HD
 http://s2.00x00.es/20927/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 group-title="Ukraine",Не время умирать (2020)
-https://s1.mvzd.ru/content/ne/vr/Ne_vremya_umirat_2021_BDRip_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Не как чужой (1955)
-https://s1.mvzd.ru/content/ne/ka/ne_kak_chuzhoi_2_18_torrents_ru_by_bm11_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Невероятный мир глазами Энцо (2019)
 https://s2.mvzd.ru/content/th/ea/The_Art_of_Racing_in_the_Rain_2019_BDRip_1080p_seleZen_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",НЕВЕСТА
@@ -3188,12 +3114,6 @@ https://live.uspeh.my/8165/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 http://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 tvg-name="НТВ Хит" group-title="Ukraine",НТВ Хит
 http://s2.00x00.es/10155/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 group-title="Ukraine",НТК
-http://stream.ntktv.ua/s/ntk/ntk.m3u8
-#EXTINF:-1 group-title="Ukraine",НТК Коломия
-https://stream.ntktv.ua/s/ntk/ntk.m3u8?cur=tva.org.ua&key=3i277
-#EXTINF:-1 tvg-name="НТК Коломия" group-title="Ukraine",НТК Коломия
-http://s2.00x00.es/10625/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",НТН
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 #EXTINF:-1 tvg-name="НТН HD" group-title="Ukraine",НТН HD
@@ -3234,8 +3154,6 @@ https://s4.mvzd.ru/content/li/me/Limelight_1952_1080p.m3u8
 https://kinoleha.net/player/odin-vystrel.mp4?original
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/on/ed/one-day_720x406.webp" group-title="Ukraine",Один день (2011)
 https://s4.mvzd.ru/content/od/in/Odin_den_2011_x264_BDRip_1080p_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Один дома (1990)
-https://s1.mvzd.ru/content/ho/me/Home_Alone_Extended_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/qq/kz/889595_JPG_720x406.webp" group-title="Ukraine",Один и два (1999)
 https://s4.mvzd.ru/content/4b/oz/Yi_Yi_2000_bdrip_1_46_teko__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/oz/9d/369320125_JPG_720x406.webp" group-title="Ukraine",Одинокий рейнджер (2013)
@@ -3258,8 +3176,6 @@ https://v.mover.uz/4r9iEFBY_m.mp4
 https://kinoleha.net/player/iskusstvo-pobezhdat.mp4?original
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/ba/ro/Baron_720x406.webp" group-title="Ukraine",Оружейный барон (2005)
 https://s4.mvzd.ru/content/lo/rd/Lord_of_War_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Особо опасен (2008)
-https://s1.mvzd.ru/content/os/ob/Osobo_opasen_2008_WEB-DLRip-AVC_Open_Matte__1080p.m3u8
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/191?unique=2026-02-20+01%3A57%3A49.533570&access_token=02f463cf-9657-42e0-b756-f22e240371be" group-title="Ukraine",ОсторожноМодерн2
 http://kinowalk.hopto.org/ostorozhnomodern2_live
 #EXTINF:-1 group-title="Ukraine",Остров (1980)
@@ -3278,8 +3194,6 @@ https://s4.mvzd.ru/content/ho/te/Hotel_Mumbai_2018_BDRip_1080p_seleZen_1080p.m3u
 https://s6.mvzd.ru/content/0n/7m/Hazbin_Hotel_01_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/sw/gm/boyhoodstill2_720x406.webp" group-title="Ukraine",Отрочество (2014)
 https://s4.mvzd.ru/content/tc/c0/0tr0chestv0_2014_D_HDRip_1400MB_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Отчаянный (1995)
-https://s1.mvzd.ru/content/de/sp/Desperado_1995_BluRay_1080p_DTS_x264_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/78/25/782589632_JPG_720x406.webp" group-title="Ukraine",Охота (2012)
 https://s4.mvzd.ru/content/oh/ot/Ohota_2012_BDRip_1080p__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/20/45/741582_JPG_720x406.webp" group-title="Ukraine",Охота за «Красным Октябрем» (1990)
@@ -3326,8 +3240,6 @@ https://s2.mvzd.ru/content/1m/st/1_mstitel_-_Trim_1080p.m3u8
 https://s4.mvzd.ru/content/7q/ac/Pered_zakatom_2004_XviD_DVDRip_bratan23_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Перед Різдвом 2020 Канада
 https://calypso.tortuga.tw/content/stream/films/too.close.for.christmas.2020.webdl.1080p.vodnerilo.mvo_105860/hls/1080/index.m3u8
-#EXTINF:-1 group-title="Ukraine",Перл Харбор (2001)
-https://s1.mvzd.ru/content/pe/ar/Pearl_Harbor_2001_1__1080p.m3u8
 #EXTINF:-1 tvg-name="Перший HD" group-title="Ukraine",Перший HD
 http://s2.00x00.es/10600/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Ukraine",ПЕРШИЙ HD
@@ -3354,16 +3266,6 @@ https://s5.mvzd.ru/content/0g/p1/Pesnya_lancha_The_Song_of_Lunch_rus_sub__1080p.
 https://s6.mvzd.ru/content/kl/s4/Pechat_zla_Touch_of_Evil_1958__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/25/62/25625_JPG_720x406.webp" group-title="Ukraine",Пи (1997)
 https://s4.mvzd.ru/content/pi/19/Pi_1998_DivX_DVDRip_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Пираты Карибского моря: Мертвецы не рассказывают сказки (2017)
-https://s1.mvzd.ru/content/pi/ra/Pirates_of_the_Caribbean_Dead_Men_Tell_No_Tales_2017_D_BDRip_720p_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Пираты Карибского моря: На краю света (2007)
-https://s1.mvzd.ru/content/pi/ra/Piraty_Karibskogo_morya_Na_krayu_Sveta_2007_Open_Matte_HybridRip-AVC_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Пираты Карибского моря: На странных берегах (2011)
-https://s1.mvzd.ru/content/pi/ra/Piraty_Karibskogo_morya_Na_strannyh_beregah_Open_Matte_WEB-DLRip_720p__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Пираты Карибского моря: Проклятие Черной жемчужины (2003)
-https://s1.mvzd.ru/content/pi/ra/Pirates_Of_The_Caribbean_The_Curse_Of_The_Black_Pearl_2003_Extended_Ed_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Пираты Карибского моря: Сундук мертвеца (2006)
-https://s1.mvzd.ru/content/pi/ra/Pirates_of_the_Caribbean_2_2006_Open_Matte_Hybrid_720p_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/ko/hr/bdeb155234a54ece839befac98b9_720x406.webp" group-title="Ukraine",Письма с Иводзимы (2006)
 https://s5.mvzd.ru/content/gq/6j/Pisjma_s_Ivodzimy_2006_x264_BDRip_1080p_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Плата за страх 2024 Франция
@@ -3388,10 +3290,10 @@ https://s5.mvzd.ru/content/9i/je/Animal_Kingdom_2016_S05E01_1080p_AMZN_WEB-DL_HE
 https://s4.mvzd.ru/content/es/ca/Escape_from_Pretoria_2020_BDRip_1080p_W_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/zp/k9/75858577855585_JPG_720x406.webp" group-title="Ukraine",Побег невозможен (1994)
 https://s5.mvzd.ru/content/wr/qq/Pobeg_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D0%B0%20HD.png" tvg-id="ПОБЕДА" group-title="Ukraine",ПОБЕДА
-https://live.uspeh.my/8391/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Победа" group-title="Ukraine",Победа
 http://s2.00x00.es/10175/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D0%B0%20HD.png" tvg-id="ПОБЕДА" group-title="Ukraine",ПОБЕДА
+https://live.uspeh.my/8391/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/32/58/3258652145_JPG_720x406.webp" group-title="Ukraine",Победа (1981)
 https://s4.mvzd.ru/content/vi/ct/Victory_1080p.m3u8
 #EXTINF:-1 tvg-name="Победа HD" group-title="Ukraine",Победа HD
@@ -3410,20 +3312,14 @@ https://s5.mvzd.ru/content/wb/kq/Warfare_2025_1080p_BluRay_x264_1080p.m3u8
 https://s5.mvzd.ru/content/r5/yq/Ore_dake_Level_Up_na_Ken_01_AniLibria_TV_WEBRip_1080p__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/il/gp/123319804387_720x406.webp" group-title="Ukraine",Поднятие уровня в одиночку (2024)
 https://s6.mvzd.ru/content/dc/3u/_Xspitfire911_Ore_dake_Level_Up_na_Ken_01_BDRip_1080p_x265_FLAC__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Подозрительные лица (1995)
-https://s1.mvzd.ru/content/th/eu/The_Usual_Suspects_1995_-_Release_for_HDCLUB_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Подстрекатели (Зачинщики) 2024 США
 https://marionetka.com/player/podstrekateli.mp4
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/84/c5/84c57f572b115e4d86afeca57466cede_720x406.webp" group-title="Ukraine",Пожары (2010)
 https://s4.mvzd.ru/content/po/ja/Pojary_2010_x264_BDRip_1080p_-HDClub_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/et/kr/732270921559_720x406.webp" group-title="Ukraine",Поле чудес (1989)
 https://s5.mvzd.ru/content/bs/sm/Pole_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Полет навигатора (1986)
-https://s1.mvzd.ru/content/de/rf/Der_Flug_des_Navigators_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/89/65/896526_JPG_720x406.webp" group-title="Ukraine",Полночный джаз (1986)
 https://s4.mvzd.ru/content/po/ln/Polnochnyy_dzhaz_1986_BDRip_1080p_8MB_1Audio__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Последнее искушение Христа (1988)
-https://s1.mvzd.ru/content/th/el/The_Last_Temptation_of_Christ_1__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Последний киногерой (1993)
 https://s2.mvzd.ru/content/po/sl/Posledniy_Kinogeroy_1993_XviD_DVDRip_Kinozal_TV_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/j7/41/256256_JPG_720x406.webp" group-title="Ukraine",Послезавтра (2004)
@@ -3436,10 +3332,10 @@ https://calypso.tortuga.tw/content/stream/films/damaged.2024.bdrip.1080p.dub_115
 https://s4.mvzd.ru/content/no/if/Pochti_znamenit_2000_BDRip_MVO_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Праведник 3 Остання глава
 https://calypso.tortuga.tw/content/stream/films/the_equalizer_3_2023_bdrip_1080p_92893/hls/1080/index.m3u8
-#EXTINF:-1 tvg-name="Премиальное HD" group-title="Ukraine",Премиальное HD
-http://s2.00x00.es/10124/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D0%B5%D0%BC%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20FHD.png" tvg-id="Премиальное HD" group-title="Ukraine",Премиальное HD
 https://live.uspeh.my/8028/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="Премиальное HD" group-title="Ukraine",Премиальное HD
+http://s2.00x00.es/10124/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Премиум Кино HD KZ" group-title="Ukraine",Премиум Кино HD KZ
 http://s2.00x00.es/10231/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/ti/ll/Tilli_720x406.webp" group-title="Ukraine",Прерванный роман Тилли (1914)
@@ -3494,8 +3390,6 @@ https://s5.mvzd.ru/content/p3/d2/3x01_Bey_ili_begi_Fight_or_Flight__1080p.m3u8
 https://s4.mvzd.ru/content/pr/of/Proffesional_1981_x264_BDRip_720p-kinozal_tv__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/51/b1/3256_JPG_720x406.webp" group-title="Ukraine",Прочь (2017)
 https://s4.mvzd.ru/content/ch/td/Get_Out_2017_BDRip_1080_ExKinoRay_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Прощай оружие! (1932)
-https://s1.mvzd.ru/content/af/ar/A_Farewell_to_Arms_1932_bdrip_1_46__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/5h/g2/c723c3dff4337b233c6c8b1fc6800044_720x406.webp" group-title="Ukraine",Прыгуны (2026)
 https://s6.mvzd.ru/content/7h/nn/Hoppers_2026_WEBRip_1080p.m3u8
 #EXTINF:-1 tvg-name="Прямий HD" group-title="Ukraine",Прямий HD
@@ -3513,9 +3407,9 @@ https://o8.anwap.be/ohls/5gUyGpOuFXgabybcQVp0Vw/1706742335/Pchelovod-40556_(anwa
 #EXTINF:-1 group-title="Ukraine",Пятница
 https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
 #EXTINF:-1 group-title="Ukraine",Пятница
-http://185.46.16.239:8000/Pyatnitsa
-#EXTINF:-1 group-title="Ukraine",Пятница
 http://5.188.221.43:8080/play/Pyatnica
+#EXTINF:-1 group-title="Ukraine",Пятница
+http://185.46.16.239:8000/Pyatnitsa
 #EXTINF:-1 tvg-name="Піксель" group-title="Ukraine",Піксель
 http://s2.00x00.es/10640/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Піксель HD" group-title="Ukraine",Піксель HD
@@ -3528,10 +3422,10 @@ http://kinowalk.hopto.org/perviryad_live
 http://91.205.196.7:8000/play/a033
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/mv/5b/MV5BMzljMmM5YmYtNmMwMS00ZTQ2LWE1YzEtODg3Y2UwNDliY2Q1XkEyXkFqcGc_V1__720x406.webp" group-title="Ukraine",Работа без авторства (2018)
 https://s4.mvzd.ru/content/we/rk/Werk_ohne_Autor_AKA_Never_Look_Away_2018_BDRip_1080p_seleZen_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Рада
-https://api-tv.ipnet.ua/api/v1/manifest/1312714970.m3u8
 #EXTINF:-1 tvg-name="Рада" group-title="Ukraine",Рада
 http://s2.00x00.es/10638/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 group-title="Ukraine",Рада
+https://api-tv.ipnet.ua/api/v1/manifest/1312714970.m3u8
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%B0%D0%B4%D0%B0%20HD.png" tvg-id="Рада HD UA" group-title="Ukraine",Рада HD UA
 https://live.uspeh.my/8347/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/6p/zk/filmy-pro-razvody-3_720x406.webp" group-title="Ukraine",Развод Надера и Симин (2011)
@@ -3570,40 +3464,28 @@ https://s5.mvzd.ru/content/gn/yw/Roman_Holiday_1080p.m3u8
 https://s5.mvzd.ru/content/sd/a4/Robin_Gud_Princ_vorov_1991_BDRip_1080r_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/du/4b/7456_JPG_720x406.webp" group-title="Ukraine",Ровно в полдень (1952)
 https://s6.mvzd.ru/content/n5/0e/Rovno_V_Poldenj_1952_VDRip_1080p.m3u8
-#EXTINF:-1 tvg-name="Родное кино" group-title="Ukraine",Родное кино
-http://s2.00x00.es/10170/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" tvg-id="РОДНОЕ КИНО" group-title="Ukraine",РОДНОЕ КИНО
 https://live.uspeh.my/8096/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="Родное кино" group-title="Ukraine",Родное кино
+http://s2.00x00.es/10170/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/yu/2m/25326_JPG_720x406.webp" group-title="Ukraine",Розенкранц и Гильденстерн мертвы (1990)
 https://s6.mvzd.ru/content/9s/30/Rozenkranc_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Рокки (1976)
-https://s1.mvzd.ru/content/ro/ck/Rocky_1976_Full_Screen_DVDRemux_11xRus_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Рокки 2 (1979)
-https://s1.mvzd.ru/content/ro/ck/Rocky_II_1979_Full_Screen_DVDRemux_10xRus_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Рокки 3 (1982)
-https://s1.mvzd.ru/content/ro/ck/Rocky_III_1982_Full_Screen_DVDRemux_11xRus_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Рокки 4 (1985)
-https://s1.mvzd.ru/content/ro/ck/Rocky_IV_1985_Full_Screen_DVDRemux_14xRus_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Рокки 5 (1990)
-https://s1.mvzd.ru/content/ro/ck/Rocky_V_1990_Full_Screen_DVDRemux_11xRus_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Рокки Бальбоа (2006)
-https://s1.mvzd.ru/content/ro/ck/Rocky_Balboa_2006_DUAL_BDRip_XviD_AC3_PROPER_-HELLYWOOD_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Рольові ігри 2024
 https://calypso.tortuga.tw/content/stream/films/role_play_2023_amzn_webdl_1080p_98679/hls/1080/index.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/wa/qg/565456_JPG_720x406.webp" group-title="Ukraine",Рома (2018)
 https://s4.mvzd.ru/content/1i/40/Roma_2018_NF_WEB-DL_1080p_OllanDGroup_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",РОМАН
-http://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 group-title="Ukraine",Роман
 http://185.76.10.53:8080/srv5/rus_roman_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="Ukraine",Роман
 https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
 #EXTINF:-1 group-title="Ukraine",Роман
 http://185.46.16.239:8000/Russkiy_roman
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D0%B5%20HD.png" tvg-id="Романтичное HD" group-title="Ukraine",Романтичное HD
-https://live.uspeh.my/8948/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 group-title="Ukraine",РОМАН
+http://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 tvg-name="Романтичное HD" group-title="Ukraine",Романтичное HD
 http://s2.00x00.es/10204/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D0%B5%20HD.png" tvg-id="Романтичное HD" group-title="Ukraine",Романтичное HD
+https://live.uspeh.my/8948/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="Ukraine",Ромео + Джульетта (1996)
 https://s2.mvzd.ru/content/ro/me/Romeo_Plus_Dzuletta_1996_XviD_DVDRip_Kinozal_TV_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/ko/ly/Kolybel_720x406.webp" group-title="Ukraine",Рука качающая колыбель (1992)
@@ -3624,10 +3506,10 @@ https://live.uspeh.my/8132/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 http://s2.00x00.es/10132/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/bz/pn/96358_JPG_720x406.webp" group-title="Ukraine",Русский отдел (1990)
 https://s5.mvzd.ru/content/tu/o6/Russia_House_1990_BDRip_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%20orig.png" tvg-id="Русский роман" group-title="Ukraine",Русский роман
-https://live.uspeh.my/8010/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Русский Роман" group-title="Ukraine",Русский Роман
 http://s2.00x00.es/10157/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%20orig.png" tvg-id="Русский роман" group-title="Ukraine",Русский роман
+https://live.uspeh.my/8010/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Русский роман HD" group-title="Ukraine",Русский роман HD
 http://s2.00x00.es/10158/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/Russian%20Extreme%20HD%20orig.png" tvg-id="Русский Экстрим" group-title="Ukraine",Русский Экстрим
@@ -3640,8 +3522,6 @@ https://s4.mvzd.ru/content/52/8j/Red_2010_1080p.m3u8
 https://s4.mvzd.ru/content/4r/pu/Red_2-1_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/kb/gn/965458_JPG_720x406.webp" group-title="Ukraine",Рэйли: Король шпионов (1983)
 https://s5.mvzd.ru/content/55/9x/01_An_Affair_With_A_Married_Woman_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Рэмбо 3 (1988)
-https://s1.mvzd.ru/content/ra/mb/Rambo-III_1988_HD-DVD_1080p_VC-1_Rus_Eng_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",СK 1
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/ef/d3/412_JPG_720x406.webp" group-title="Ukraine",Самолетом поездом машиной (1987)
@@ -3700,24 +3580,12 @@ http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr-lq/playlist.m3u8
 https://s6.mvzd.ru/content/jy/1b/Snowpiercer_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Скрытый удар (2023) Джеки Чан
 https://kinoleha.net/player/skrytyj-udar.mp4?original
-#EXTINF:-1 group-title="Ukraine",Славные парни (1990)
-https://s1.mvzd.ru/content/go/od/Goodfellas_1990_x264_BDRip_ac3_Rus_Eng_subs_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/9t/p9/899538_big_a85401b0be_720x406.webp" group-title="Ukraine",Сладкая жизнь (1960)
 https://s6.mvzd.ru/content/8a/0p/Sladkaya_zhizn_film_1960__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Смертельная битва (1995)
 https://s3.mvzd.ru/content/mo/rt/Mortal_Kombat_1995_1080p_BDRip_Atlas31__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Смертельная гонка (2008)
 https://s2.mvzd.ru/content/de/at/Death_Race_2008_1080p_BluRay_DTS_x264_HDCLUB_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Смертельное оружие (1987)
-https://s1.mvzd.ru/content/le/th/Lethal_Weapon_1987_DVDRip_x264_aac_srt-tRuAVC_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Смертельное оружие 2 (1989)
-https://s1.mvzd.ru/content/le/th/Lethal_Weapon_2_1989_720p_BluRay_12xRus_Eng_HDCLUB-SbR_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Смертельное оружие 3 (1992)
-https://s1.mvzd.ru/content/le/th/Lethal_Weapon_3_1992_720p_BluRay_9xRus_Eng_HDCLUB-SbR_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Смертельное оружие 4 (1998)
-https://s1.mvzd.ru/content/le/th/Lethal_Weapon_4_1998_720p_BluRay_8xRus_Eng_HDCLUB-SbR_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Смертельные компаньоны (1961)
-https://s1.mvzd.ru/content/sm/er/Smertelnye_kompanony_vestren_priklyucheniya_1961_god__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Смотрим 100% Любовь
 https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
 #EXTINF:-1 tvg-name="Смотрим HD" group-title="Ukraine",Смотрим HD
@@ -3732,16 +3600,14 @@ http://185.76.10.53:8080/srv5/teledom/tracks-v1a1/mono.m3u8?cid=144&did=5366158&
 https://live.uspeh.my/9461/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="Ukraine",Создатель (1985)
 https://s2.mvzd.ru/content/so/zd/Sozdatel_1985_XviD_DVDRip_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Создатель (2023)
-https://s1.mvzd.ru/content/so/zd/Sozdatel_2023_WEB-DL_2160p_HDR_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/b5/sg/B5sGjwuYDWRMuQMeZeMdWQ_720x406.webp" group-title="Ukraine",Солдаты неудачи (2008)
 https://s4.mvzd.ru/content/tr/op/Tropic_Thunder_2008_Director_s_Cut_BDRip_1080p_HEVC_10_bit_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Солнце
-http://185.46.16.239:8000/Disney_Channel
 #EXTINF:-1 group-title="Ukraine",Солнце
 http://5.188.221.43:8080/play/disney
 #EXTINF:-1 group-title="Ukraine",Солнце
 https://flussonic.mkpnet.ru/tv-ac43800065b9b1b7/video.m3u8
+#EXTINF:-1 group-title="Ukraine",Солнце
+http://185.46.16.239:8000/Disney_Channel
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/93/ji/w1500_51593566_720x406.webp" group-title="Ukraine",Солнце моё (2022)
 https://s4.mvzd.ru/content/z8/pb/Aftersun_2022_BDRip_1080p_ot_New-Team_JNS82_1080p.m3u8
 #EXTINF:-1 tvg-name="Сонце" group-title="Ukraine",Сонце
@@ -3842,8 +3708,6 @@ https://s4.mvzd.ru/content/ta/xi/taxi_5_hevc_1080p_1080p.m3u8
 https://s4.mvzd.ru/content/ta/la/Talantlivyj_mister_Ripli_1999_RUS_BDRip_XviD_AC3_-HQCLUB_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/56/25/56256256_JPG_720x406.webp" group-title="Ukraine",Там, где цветет лимон (2006)
 https://s4.mvzd.ru/content/gd/ec/Gde_cveta_limun_zut_2006__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Танго и Кэш (1989)
-https://s1.mvzd.ru/content/ta/ng/Tango_Cash_1989_BDRip_1080p_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%A2%D0%91%20HD.png" tvg-id="СТБ HD UA" group-title="Ukraine",ТБ HD UA
 https://live.uspeh.my/8090/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="Ukraine",ТВ 3
@@ -3882,24 +3746,10 @@ https://s4.mvzd.ru/content/te/lo/Telohranitel_1992_XviD_DVDRip_Kinozal_TV_1080p.
 http://kinoleha.net/load/temnyj-shum
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/oa/x9/8f928adb324c8610a913e35b0efe1f99_720x406.webp" group-title="Ukraine",Теория большого взрыва (2007)
 https://s4.mvzd.ru/content/6k/k8/The_Big_Bang_Theory_Season_01_Episode_01_Full_HD_BD-Remux_by_Wild_Cat_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Терминатор (1984)
-https://s1.mvzd.ru/content/te/rm/Terminator_1984_1080p_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Терминатор 2: Судный день (1991)
-https://s1.mvzd.ru/content/te/rm/Terminator_2_1991_Open_Matte_Hybrid_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Терминатор 3: Восстание машин (2003)
-https://s1.mvzd.ru/content/te/rm/Terminator-3_Rise_of_the_Machines_1080p_2003_D_BDRip_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Терминатор: Генезис (2015)
-https://s1.mvzd.ru/content/te/rm/Terminator_Genisys_2015_1080p_BluRay_DTS_x264_D-Z0N3_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Терминатор: Да придёт спаситель (2009)
-https://s1.mvzd.ru/content/te/rm/Terminator_Salvation_Director_s_cut_2009_BDRip_1080p_5xRus_Ukr_Eng_Sub_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Терминатор: Тёмные судьбы (2019)
-https://s1.mvzd.ru/content/6t/er/6_Terminator_Temnye_sudby_2019g_1080p.m3u8
 #EXTINF:-1 tvg-name="ТЕТ HD" group-title="Ukraine",ТЕТ HD
 http://s2.00x00.es/10610/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%A2%D0%95%D0%A2%20HD.png" tvg-id="ТЕТ HD UA" group-title="Ukraine",ТЕТ HD UA
 https://live.uspeh.my/8138/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 group-title="Ukraine",Тихоокеанский рубеж (2013)
-https://s1.mvzd.ru/content/re/le/Release_for_RuTracker_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",ТНТ Music
 http://185.46.16.239:8000/Nashe_TV
 #EXTINF:-1 group-title="Ukraine",То что внутри 2024
@@ -3958,14 +3808,10 @@ https://s4.mvzd.ru/content/ty/az/Tyazhest_cepey_2_-_The_Weight_of_Chains_2_2014_
 https://s5.mvzd.ru/content/fo/q2/Darkest_Hour_2017_Lic_BDRip_1080p_ExKinoRay_1080p.m3u8
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/206?unique=2026-02-24+17%3A40%3A47.422997&access_token=57151376-0a1e-4bbb-958e-3fc45e2f2b28" group-title="Ukraine",У КРАЯ БЕЗДНЫ
 http://kinowalk.hopto.org/ddator_live
-#EXTINF:-1 group-title="Ukraine",У самого синего моря (1935)
-https://s1.mvzd.ru/content/us/am/U_samogo_sinego_morya_torrents_ru__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/nw/64/hoxn16k0abl747p871yga52a242d4dfo_720x406.webp" group-title="Ukraine",Убийства в одном здании (2021)
 https://s6.mvzd.ru/content/4j/x0/Only_Murders_in_the_Building_S03E01_WEBDL_1080p_HEVC_2xRus_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/af/y7/ubiystvo-na-plyazhe_3_720x406.webp" group-title="Ukraine",Убийство на пляже (2013)
 https://s6.mvzd.ru/content/d7/w3/S02E01_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Убийца (2023)
-https://s1.mvzd.ru/content/th/ek/The_Killer_2023_1080p_NC_scarfilm_1__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Убийца (Таиланд 2023)
 https://kinoleha.net/player/ubijca.mp4?original
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/fq/9e/4896525_JPG_720x406.webp" group-title="Ukraine",Убить пересмешника (1962)
@@ -3994,24 +3840,18 @@ https://s6.mvzd.ru/content/ym/ht/Uroki_vozdenija_2006_DivX_DVDRip_deserter_1080p
 https://s6.mvzd.ru/content/sl/fw/LEARNING_TO_DRIVE_-_Movie_1_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/14/52/14524525_JPG_720x406.webp" group-title="Ukraine",Ученик чудовища (2015)
 https://s4.mvzd.ru/content/ba/ke/Bakemono_no_Ko_2018_BDRip_1080p_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Фантастические твари и где они обитают (2016)
-https://s1.mvzd.ru/content/fa/nt/Fantastic_Beasts_and_Where_to_Find_Them_2016_BDRip_1080p_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Фантастические твари: Тайны Дамблдора (2022)
-https://s1.mvzd.ru/content/fa/nt/Fantastic_Beasts_The_Secrets_of_Dumbledore_2022_BDRip_1080p_6xRus_2xUk_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Феи: Тайна зимнего леса (2012)
 https://s2.mvzd.ru/content/fe/it/Fei_tayna_zimnego_lesa_2012_D_BDRip_1080p_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%A4%D0%B5%D0%BD%D0%B8%D0%BA%D1%81%20%D0%BF%D0%BB%D1%8E%D1%81%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" tvg-id="Феникс+ Кино" group-title="Ukraine",Феникс+ Кино
-https://live.uspeh.my/8412/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="Феникс+ Кино" group-title="Ukraine",Феникс+ Кино
 http://s2.00x00.es/10111/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-logo="https://icon.uspeh.my/icon/%D0%A4%D0%B5%D0%BD%D0%B8%D0%BA%D1%81%20%D0%BF%D0%BB%D1%8E%D1%81%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" tvg-id="Феникс+ Кино" group-title="Ukraine",Феникс+ Кино
+https://live.uspeh.my/8412/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/bs/1h/Shema_720x406.webp" group-title="Ukraine",Финикийская схема (2025)
 https://s4.mvzd.ru/content/u4/f4/The_Phoenician_Scheme_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/rs/8l/fink-fhrt-ab_720x406.webp" group-title="Ukraine",Финк включает первую передачу (1999)
 https://s6.mvzd.ru/content/e7/f0/FINK_FAHRT_AB_1998_DVD_-_Movie_1_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/j9/ua/150682434001_720x406.webp" group-title="Ukraine",Формула 1 (2025)
 https://s4.mvzd.ru/content/lk/nn/F1_The_Movie_2025_1080p_iT_WEB-DL_H_264-EniaHD_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/eb/42/eb42390dacd138a73963ed096c4cc15b_480x282.webp" group-title="Ukraine",Форсаж (2001)
-https://s1.mvzd.ru/content/th/ef/The_Fast_the_Furious_2001_Extended_Cut_BDRip_720p_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/86/02/86021a157fb73307bee3e98030eaafb3_480x282.webp" group-title="Ukraine",Форсаж 4 (2009)
 https://s2.mvzd.ru/content/f4/tr/f4_-_Trim_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/ls/3k/cec5c3u-960_720x406.webp" group-title="Ukraine",Форсаж 5 (2011)
@@ -4026,8 +3866,6 @@ https://s2.mvzd.ru/content/th/ef/The_Fate_of_the_Furious_2017_Lic_BDRip_1080p_Ex
 https://s2.mvzd.ru/content/f9/20/F9_2021_TC_BDRip_1080p_ELEKTRI4KA_UNIONGANG_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Форсаж 9 2021
 https://marionetka.com/player/forsaj-9.mp4
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/tu/mb/tumblr_631ee6981388d3a9e4707a4c2bdeaf8c_388d48e7_1280_480x282.webp" group-title="Ukraine",Форсаж X (2023)
-https://s1.mvzd.ru/content/fa/st/Fast_X_2023_BDRip_1080p_pk_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/32/52/325252525252_JPG_480x282.webp" group-title="Ukraine",Форсаж: Хоббс и Шоу (2019)
 https://s2.mvzd.ru/content/fa/st/Fast_and_Furious_Presents_Hobbs_and_Shaw_2019_Lic_BDRip_1080p_seleZen_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/s1/44/7452302_JPG_720x406.webp" group-title="Ukraine",Франкенштейн (1931)
@@ -4062,12 +3900,6 @@ https://s4.mvzd.ru/content/wa/tc/Watchmen_2009_Ultimate_Cut_BDRip_1080p_HEVC__10
 https://s2.mvzd.ru/content/mo/rt/Mortal_Engines_2018_Lic_BDRip_1080p_seleZen_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/ya/3g/w1500_52306148_720x406.webp" group-title="Ukraine",Царство падальщиков (2023)
 https://s5.mvzd.ru/content/8u/cz/Scavengers_Reign_Season_01_Episode_01_By_Wild_Cat_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Царь царей (1961)
-https://s1.mvzd.ru/content/ki/ng/King_of_Kings_1961_720p_BluRay_Rus_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Цвет денег (1986)
-https://s1.mvzd.ru/content/th/ec/The_Color_of_Money_1986_1080p_Bluray_4xRus_Ukr_Eng_HDCLUB_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Цельнометаллическая оболочка (1987)
-https://s1.mvzd.ru/content/fu/ll/Full_Metal_Jacket_1987_BDRip_1__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/cy/rk/cyrk_720x406.webp" group-title="Ukraine",Цирк (1928)
 https://s4.mvzd.ru/content/th/ec/The_Circus_1928_Criterion_BluRay_Remux_1080p_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Чарли-Пуля (2023)
@@ -4080,8 +3912,6 @@ http://5.188.221.43:8080/play/che
 https://s4.mvzd.ru/content/ch/el/CHelovek_dozhdya_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/ci/89/IMG_2025_720x406.webp" group-title="Ukraine",Человек с запада (1958)
 https://s6.mvzd.ru/content/1c/g2/chelovek_s_zapada_1_46_rutracker_by_bm11_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Человек-муравей (2015)
-https://s1.mvzd.ru/content/ch/el/CHelovek-muravei_-_Ant-Man_2015__1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Человек-муравей и Оса: Квантомания (2023)
 https://s2.mvzd.ru/content/an/tm/Ant_Man_and_the_Wasp_Quantumania_2023_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/mv/5b/MV5BMjQ5MjlkMGUtNzYwYy00YWI2LTliNmQtNzcwNDYwOWZkNTRhXkEyXkFqcGc_V1__720x406.webp" group-title="Ukraine",Челюсти (1975)
@@ -4112,16 +3942,8 @@ https://s5.mvzd.ru/content/h0/go/Chto_moglo_byt_huzhe_2001_BDRip_1080p_MediaClub
 https://s4.mvzd.ru/content/ch/ud/CHudo_2004_Miracle__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/01/15/011547_1280x720_494841_011_720x406.webp" group-title="Ukraine",Чудо (2017)
 https://s4.mvzd.ru/content/wo/nd/Wonder_2017_BDRip_1080p_ExKinoRay_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Чудо-женщина (2017)
-https://s1.mvzd.ru/content/wo/nd/Wonder_Woman_2017_1080p_BluRay_Rus_Ukr_Eng_DON_1__1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Чужие (1986)
-https://s1.mvzd.ru/content/al/ie/Aliens_1986_Special_Edition_Open_Matte_HybridRip_x264_seleZen_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Чужие деньги (1991)
 https://s2.mvzd.ru/content/ch/uz/chuzhie_-_Trim_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/b8/6e/b86e945f57f4319ef963c64edd4a9e96_480x282.webp" group-title="Ukraine",Чужой (1979)
-https://s1.mvzd.ru/content/ch/uz/Chuzhoi_1979_Directors_Cut_DUAL_BDRip-AVC_AC3_-HRIME_1080p.m3u8
-#EXTINF:-1 group-title="Ukraine",Чужой: Завет (2017)
-https://s1.mvzd.ru/content/al/ie/Alien_Covenant_2017_Hybrid_Open_Matte_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/mv/5b/MV5BZDM0MGE1NGUtN2FlYS00MmY0LThjMzQtMmIyZTBlYmY3OWQyXkEyXkFqcGc_V1__480x282.webp" group-title="Ukraine",Чужой: Ромул (2024)
 https://s3.mvzd.ru/content/al/ie/Alien_Romulus_2024_1080p_Dub_scarfilm_org__1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/iy/bp/321565_JPG_720x406.webp" group-title="Ukraine",Чёрная Вдова (2021)
@@ -4148,16 +3970,14 @@ https://s4.mvzd.ru/content/l3/02/Eddington_2025_1080p_AMZN_-_New-Team_1080p.m3u8
 http://kinowalk.hopto.org/equilibrium_live
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/15/80/1580850_480x282.webp" group-title="Ukraine",Экстрасенсы (2014)
 https://s3.mvzd.ru/content/so/la/Solace_2015_D_BDRip_1080p_ExKinoRay_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/ye/po/YEpoha_nevinnosti_480x282.webp" group-title="Ukraine",Эпоха невинности (1993)
-https://s1.mvzd.ru/content/th/ea/The_Age_of_Innocence_1993_720p_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/jf/4m/yeto_sluchilos_odnazhdy_nochyu_teleprogramma_720x406.webp" group-title="Ukraine",Это случилось однажды ночью (1934)
 https://s6.mvzd.ru/content/qo/37/Release_for_RuTracker_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/mv/5b/MV5BNjI0MjkzZDUtZDRlZS00MDEzLWIwNzMtZGE1YmFhYWZkMDE5XkEyXkFqcGc_V1__720x406.webp" group-title="Ukraine",Эффект бабочки (2003)
 https://s4.mvzd.ru/content/ef/fe/Effekt_babochki_rezhiserskaya_versiya_2004_x264_BDRip_1080p_HDCLUB_1080p.m3u8
 #EXTINF:-1 group-title="Ukraine",Ю
-http://185.46.16.239:8000/YU_TV
-#EXTINF:-1 group-title="Ukraine",Ю
 https://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
+#EXTINF:-1 group-title="Ukraine",Ю
+http://185.46.16.239:8000/YU_TV
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/0e/jc/MV5BMWYzYTIxODktZGEyMC00NzQ3LTgwZWMtNTlhOGFkNzAyYzk2XkEyXkFqcGc_V1__720x406.webp" group-title="Ukraine",Я видел свечение телевизора (2023)
 https://s6.mvzd.ru/content/pf/yk/I_Saw_the_TV_Glow_2024_1080p_AMZN_ot_New-Team_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://1rus.ru/content/q3/kr/iskat_720x406.webp" group-title="Ukraine",Я иду искать (2019)
@@ -4705,15 +4525,13 @@ http://stitch.teletarget.ru/vintera/terra/index.m3u8
 #EXTINF:-1 group-title="Знания",Успех
 https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8
 
-# ========== КАДР (VPN) (27 каналов) ==========
+# ========== КАДР (VPN) (26 каналов) ==========
 #EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-anime/picon.png" tvg-name="КАДР Аниме" tvg-id="AntennaKadrAnime.ru" group-title="КАДР (VPN)",КАДР Аниме
 https://live.antenna-tv.com/kadr-anime/index.m3u8
 #EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-arthaus/picon.png" tvg-name="КАДР Артхаус" tvg-id="AntennaKadrArthaus.ru" group-title="КАДР (VPN)",КАДР Артхаус
 https://live.antenna-tv.com/kadr-arthaus/index.m3u8
 #EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-boevik/picon.png" tvg-name="КАДР Боевик" tvg-id="AntennaKadrBoevik.ru" group-title="КАДР (VPN)",КАДР Боевик
 https://live.antenna-tv.com/kadr-boevik/index.m3u8
-#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-bollivud/picon.png" tvg-name="КАДР Болливуд" tvg-id="AntennaKadrBollivud.ru" group-title="КАДР (VPN)",КАДР Болливуд
-https://live.antenna-tv.com/kadr-bollivud/index.m3u8
 #EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-voennoe/picon.png" tvg-name="КАДР Военное" tvg-id="AntennaKadrVoennoe.ru" group-title="КАДР (VPN)",КАДР Военное
 https://live.antenna-tv.com/kadr-voennoe/index.m3u8
 #EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-detektiv/picon.png" tvg-name="КАДР Детектив" tvg-id="AntennaKadrDetektiv.ru" group-title="КАДР (VPN)",КАДР Детектив
@@ -5191,13 +5009,15 @@ https://s91412.cdn.ngenix.net/mdrm/CH_U/variant.m3u8
 #EXTINF:-1 group-title="Релакс",Home HD
 http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 
-# ========== РЕЛИГИЯ (10 каналов) ==========
+# ========== РЕЛИГИЯ (11 каналов) ==========
 #EXTINF:-1 group-title="Религия",МузСоюз
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1 group-title="Религия",МузСоюз HD
 http://hls.tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1 group-title="Религия",Надежда
 http://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 group-title="Религия",Сити Эдем ТВ
+https://autopilot.catcast.tv/content/34246/index.m3u8?password=loganet
 #EXTINF:-1 group-title="Религия",Союз
 http://185.46.16.239:8000/Soyuz
 #EXTINF:-1 group-title="Религия",Союз HD
@@ -5213,7 +5033,7 @@ http://bv.mediacdn.ru/cdn/blagvest/playlist.m3u8
 #EXTINF:-1 group-title="Религия",Три ангела
 https://hls.tv.3angels.ru/stream.m3u8
 
-# ========== СПОРТ (25 каналов) ==========
+# ========== СПОРТ (26 каналов) ==========
 #EXTINF:-1 group-title="Спорт",Astrakhan.RU Sport
 http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v5a1/index.m3u8
 #EXTINF:-1 group-title="Спорт",Eurosport 1
@@ -5226,6 +5046,8 @@ http://31.148.5.241/Eurosport_2_HD/index.m3u8
 https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
 #EXTINF:-1 group-title="Спорт",Fast&FunBox HD
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
+#EXTINF:-1 group-title="Спорт",FightBox HD
+https://stream2.somon.tv/Fightbox/index.m3u8
 #EXTINF:-1 group-title="Спорт",viju+ Sport
 http://178.134.1.158:8081/viasatsport/index.m3u8
 #EXTINF:-1 tvg-id="belarus5-inet" group-title="Спорт",Беларусь 5 Интернет
@@ -5265,9 +5087,23 @@ http://88.218.242.237:8001/Start_Triumf_HD
 #EXTINF:-1 group-title="Спорт",ТВ Спорт
 http://live-3.otcnet.ru/sportivny/index.m3u8
 
-# ========== ТЕСТ-02-12 (1 каналов) ==========
-#EXTINF:-1 tvg-name="Шлягер FM" tvg-id="shlyagerfm" group-title="ТЕСТ-02-12",Шлягер FM
-http://138.201.201.47//playlist.php?id=shlyagerfm
+# ========== ТЕСТ-02-12 (8 каналов) ==========
+#EXTINF:-1 tvg-name="Lale" tvg-id="lale" group-title="ТЕСТ-02-12",Lale
+http://138.201.201.47//playlist.php?id=lale
+#EXTINF:-1 tvg-name="LangLab" tvg-id="lang-lab" group-title="ТЕСТ-02-12",LangLab
+http://138.201.201.47//playlist.php?id=lang-lab
+#EXTINF:-1 tvg-name="NIKI Junior" tvg-id="niki-junior" group-title="ТЕСТ-02-12",NIKI Junior
+http://138.201.201.47//playlist.php?id=niki-junior
+#EXTINF:-1 tvg-name="NIKI Kids" tvg-id="niki-kids" group-title="ТЕСТ-02-12",NIKI Kids
+http://138.201.201.47//playlist.php?id=niki-kids
+#EXTINF:-1 tvg-name="Setanta Ukraine" tvg-id="setanta-ukraine" group-title="ТЕСТ-02-12",Setanta Ukraine
+http://138.201.201.47//playlist.php?id=setanta-ukraine
+#EXTINF:-1 tvg-name="Пiксель" tvg-id="piksel" group-title="ТЕСТ-02-12",Пiксель
+http://138.201.201.47//playlist.php?id=piksel
+#EXTINF:-1 tvg-name="Пiксель HD" tvg-id="piksel-hd" group-title="ТЕСТ-02-12",Пiксель HD
+http://138.201.201.47//playlist.php?id=piksel-hd
+#EXTINF:-1 tvg-name="Плюс Плюс" tvg-id="plyus-plyus" group-title="ТЕСТ-02-12",Плюс Плюс
+http://138.201.201.47//playlist.php?id=plyus-plyus
 
 # ========== ХОББИ (16 каналов) ==========
 #EXTINF:-1 group-title="Хобби",Fashion TV
